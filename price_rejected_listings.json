@@ -34357,5 +34357,18 @@
     "min_price": 39.0,
     "max_price": 115.0,
     "first_recorded_at": "2026-11-28T18:45:13.919950+00:00"
+  },
+  "v1|860185384182|0": {
+    "item_id": "v1|860185384182|0",
+    "title": "2024 NY Yankees George Costanza Traveling Secretary Seinfeld Bobblehead 7/5/24",
+    "price": 149.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/860185384182?_skw=George+Costanza+Traveling+Secretary+Bobble+Head&hash=itemc8470b54f6:g:gbcAAeSwlYdrCxyO",
+    "search_label": "Yankees Seinfeld George Costanza Traveling Secretary Bobble Head",
+    "search_query": "George Costanza Traveling Secretary Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-11-28T19:35:12.572752+00:00"
   }
 }
