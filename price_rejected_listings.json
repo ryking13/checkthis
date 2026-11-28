@@ -34383,5 +34383,18 @@
     "min_price": 54.0,
     "max_price": 60.0,
     "first_recorded_at": "2026-11-28T20:10:14.251501+00:00"
+  },
+  "v1|880160201779|0": {
+    "item_id": "v1|880160201779|0",
+    "title": "Sunset Riders SNES Authentic Tested and Working",
+    "price": 120.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/880160201779?_skw=Sunset+Riders&hash=itemcceda2dc33:g:BRsAAeSwjBNrCzRu",
+    "search_label": "Sunset Riders SNES",
+    "search_query": "Sunset Riders",
+    "rejection": "above_max",
+    "min_price": 51.0,
+    "max_price": 90.0,
+    "first_recorded_at": "2026-11-28T20:15:13.761142+00:00"
   }
 }
