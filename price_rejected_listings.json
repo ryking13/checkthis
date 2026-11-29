@@ -34565,5 +34565,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-11-29T09:00:22.978723+00:00"
+  },
+  "v1|820413059112|0": {
+    "item_id": "v1|820413059112|0",
+    "title": "2026 New York Yankees Seinfeld George Costanza Calzone Bobblehead 8/27 ",
+    "price": 60.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820413059112?_skw=George+Costanza+Calzone+Bobble+Head&hash=itembf046dd028:g:upUAAeSwwelqr4Td&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mnWV5w00mXmXCevkrmcVnxzRtO0faYQqgfGEVCF2VG9V1KIXZOgalYA8lE%2FDeKzz0SLh4niQW2g5Au5YZtgGqqTN1Aus0ergcCKzqchGwIwAd7xwSq8vrB1UuIAyZ%2FbviWiy2j5NUfOIfDVPAFM8tqiFDdpb9Bl7AMwqQa3GtkpXBiruQjUeZ%2Buow4lVqfO7vIEliyFJA7jqazcNd5WIrnKXE98rhFihTZ6GXSZ6xAbKfeFgb8mw2Fxl7wpbH78%2Bc0f7yAVNdl17A0TNjyaQy28cfj4SF2gv0Fvit5025B4Uj9II7Voz3k37JcHKlnKGM%3D",
+    "search_label": "Yankees Seinfeld George Costanza Calzone Bobble Head",
+    "search_query": "George Costanza Calzone Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 40.0,
+    "first_recorded_at": "2026-11-29T13:10:12.990481+00:00"
   }
 }
