@@ -34643,5 +34643,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-11-29T19:40:14.118068+00:00"
+  },
+  "v1|377687218061|0": {
+    "item_id": "v1|377687218061|0",
+    "title": "Indiana Jones and the Infernal Machine N64 Cartridge, Tested Working",
+    "price": 109.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/377687218061?_skw=Indiana+Jones+Infernal+Machine+n64&hash=item57efe9978d:g:fXcAAeSwtWRrDH~8",
+    "search_label": "Indiana Jones Infernal Machine",
+    "search_query": "Indiana Jones Infernal Machine n64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 90.0,
+    "first_recorded_at": "2026-11-29T19:50:14.431253+00:00"
   }
 }
