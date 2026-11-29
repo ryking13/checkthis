@@ -34474,5 +34474,18 @@
     "min_price": null,
     "max_price": 40.0,
     "first_recorded_at": "2026-11-29T01:35:11.184677+00:00"
+  },
+  "v1|860186101684|0": {
+    "item_id": "v1|860186101684|0",
+    "title": "Lot of 2 Sony Walkman WM-FX195 Cassette Players FM/AM Radio For Parts Repair",
+    "price": 35.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/860186101684?_skw=sony+wm-FX195&hash=itemc8471647b4:g:BPkAAeSw49lrC4XL",
+    "search_label": "sony wm-FX195 Walkman",
+    "search_query": "sony wm-FX195",
+    "rejection": "above_max",
+    "min_price": 9.0,
+    "max_price": 30.0,
+    "first_recorded_at": "2026-11-29T02:05:13.988202+00:00"
   }
 }
