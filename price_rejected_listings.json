@@ -34734,5 +34734,18 @@
     "min_price": 51.0,
     "max_price": 135.0,
     "first_recorded_at": "2026-11-29T22:10:14.290549+00:00"
+  },
+  "v1|366833283327|0": {
+    "item_id": "v1|366833283327|0",
+    "title": "Nintendo Pokémon Stadium 2 Nintendo 64 N64 Multiplayer NTSC-U/C (US/CA) 2001",
+    "price": 85.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/366833283327?_skw=pokemon+stadium+2&hash=item5568f7b0ff:g:UssAAeSw-5ZrBK0Y",
+    "search_label": "Pokemon Stadium 2 (need $50 or less)",
+    "search_query": "pokemon stadium 2",
+    "rejection": "above_max",
+    "min_price": 54.0,
+    "max_price": 60.0,
+    "first_recorded_at": "2026-11-29T22:25:19.632480+00:00"
   }
 }
