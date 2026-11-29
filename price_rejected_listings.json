@@ -34604,5 +34604,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-11-29T18:15:13.668093+00:00"
+  },
+  "v1|206735148083|0": {
+    "item_id": "v1|206735148083|0",
+    "title": "Konami Sunset Riders for Super Nintendo SNES NTSC-U/C (US/Canada)",
+    "price": 100.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/206735148083?_skw=Sunset+Riders&hash=item3022600433:g:XPsAAeSwNJJrDHF7",
+    "search_label": "Sunset Riders SNES",
+    "search_query": "Sunset Riders",
+    "rejection": "above_max",
+    "min_price": 51.0,
+    "max_price": 90.0,
+    "first_recorded_at": "2026-11-29T18:50:16.424103+00:00"
   }
 }
