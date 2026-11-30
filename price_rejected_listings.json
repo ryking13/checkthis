@@ -34942,5 +34942,31 @@
     "min_price": 54.0,
     "max_price": 60.0,
     "first_recorded_at": "2026-11-30T16:10:14.334293+00:00"
+  },
+  "v1|800981764273|0": {
+    "item_id": "v1|800981764273|0",
+    "title": "Apple iPod Classic 7th Gen 160GB White MP3 Music Player Tested and Working",
+    "price": 160.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/800981764273?_skw=ipod+classic+7th+gen&hash=itemba7e3bc8b1:g:LXkAAeSwbDlrDGA~",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-11-30T18:00:20.088853+00:00"
+  },
+  "v1|128225646470|0": {
+    "item_id": "v1|128225646470|0",
+    "title": "Sony Walkman WM-FS111 Cassette Player AM/FM Radio, Tested and Working",
+    "price": 75.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/128225646470?_skw=Sony+WM-FS111+Walkman&hash=item1ddad81786:g:Z1oAAeSweIZrDbTh",
+    "search_label": "Sony WM-FS111 Sport Walkman FM Radio",
+    "search_query": "Sony WM-FS111 Walkman",
+    "rejection": "above_max",
+    "min_price": 20.0,
+    "max_price": 65.0,
+    "first_recorded_at": "2026-11-30T18:00:20.088853+00:00"
   }
 }
