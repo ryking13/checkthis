@@ -34773,5 +34773,18 @@
     "min_price": 39.0,
     "max_price": 100.0,
     "first_recorded_at": "2026-11-30T00:00:26.824803+00:00"
+  },
+  "v1|257878393029|0": {
+    "item_id": "v1|257878393029|0",
+    "title": "Sunset Riders SNES Authentic Tested Genuine Clean Pins Super Nintendo Konami",
+    "price": 129.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/257878393029?_skw=Sunset+Riders&hash=item3c0ac000c5:g:HHgAAeSwfRFrDNof",
+    "search_label": "Sunset Riders SNES",
+    "search_query": "Sunset Riders",
+    "rejection": "above_max",
+    "min_price": 51.0,
+    "max_price": 90.0,
+    "first_recorded_at": "2026-11-30T02:15:15.088849+00:00"
   }
 }
