@@ -34864,5 +34864,31 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-11-30T09:00:17.394290+00:00"
+  },
+  "v1|227633939181|0": {
+    "item_id": "v1|227633939181|0",
+    "title": "2025 Yankees Seinfeld George Costanza Sleeping Under Desk Bobblehead",
+    "price": 179.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/227633939181?_skw=George+Costanza+Nap+Bobble+Head&hash=item35000a42ed:g:KuUAAeSwGWZrCJ2d",
+    "search_label": "Yankees Seinfeld George Costanza Nap Bobble Head",
+    "search_query": "George Costanza Nap Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 120.0,
+    "first_recorded_at": "2026-11-30T13:05:13.996471+00:00"
+  },
+  "v1|206736309826|0": {
+    "item_id": "v1|206736309826|0",
+    "title": "Expert Gamer #56 ( Feb, 1999) & #76 (Oct, 2000) Ogre Battle 64 Spider-Man Zelda",
+    "price": 23.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/206736309826?_skw=Ogre+Battle+64&hash=item302271be42:g:DiEAAeSwR8hoIR40&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kz7tz9o9A4fIxG%2FBE6JGsiQ%2FSu0%2BKN0nqqCVJuvbivXeG%2Bz26jKn4QMY06t8%2FgyxDcBkke2qkP432q0Gy2%2BeU%2FLiYMCGXODwJhEwO6dBVleZWvEhsaG%2FE4OnYgc3DqtBix3hfP1yADFFgF8WnsqkAMXSUjavNhEbxyBXnKG4gdY992071BPemR%2FDbjz9ZqYKjFHvyGvuWMYMEPC79DOAT1oIK8syfgsPuuCOEdNe70RWTf3V3qShlmQb%2B1MhQTzcAZQuPIJNfTItsVjV3itprYmpU65SzkmrPRBG0v%2BJkWHQ%3D%3D",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "below_min",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-11-30T13:05:13.996471+00:00"
   }
 }
