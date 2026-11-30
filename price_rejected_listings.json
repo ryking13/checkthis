@@ -35124,5 +35124,18 @@
     "min_price": 51.0,
     "max_price": 90.0,
     "first_recorded_at": "2026-11-30T22:35:12.380090+00:00"
+  },
+  "v1|137976844087|0": {
+    "item_id": "v1|137976844087|0",
+    "title": "Seinfeld George Costanza Calzone Bobblehead Figure Original Unopened, Baseball",
+    "price": 55.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/137976844087?_skw=George+Costanza+Calzone+Bobble+Head&hash=item20200f8f37:g:q9IAAeSwtQlrDgS4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lvZF0I14PddXujn%2BDxpJyp2X4BbFdQ8%2Bfq6POuRoaA%2Boa5FFlz2urGA3Uthq%2BsTLEaLWSybs9wIWxE%2FyzIi1gLMjrb8IoEKi5bZTKKg8ned1IYSDh%2F0RDAhjWnAY7gIrghGLW%2FLwVGFBvdEQTpKf7ntbmwfYVrUB0r9UdbU79e52F0gunCDQpvEXyvMC1lqAIe9jE6CMDLiapf%2BJaHECKrnHrQypZRiALoP3S8byj0%2FLPC2pS717%2FduOIq%2FPa7mxdDj%2BtV4Q7jvc9BVphnY%2BrzeJUTqkmGbI6ak%2FYUMgI0Fj%2BtSMTeo%2Fbu%2BKtlPfRAvEw%3D",
+    "search_label": "Yankees Seinfeld George Costanza Calzone Bobble Head",
+    "search_query": "George Costanza Calzone Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 40.0,
+    "first_recorded_at": "2026-11-30T23:30:17.791067+00:00"
   }
 }
