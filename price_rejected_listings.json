@@ -35111,5 +35111,18 @@
     "min_price": 39.0,
     "max_price": 130.0,
     "first_recorded_at": "2026-11-30T22:30:16.087645+00:00"
+  },
+  "v1|157952264581|0": {
+    "item_id": "v1|157952264581|0",
+    "title": "Sunset Riders:– Original Acrylic Painting Cowboy Horse  11 x14",
+    "price": 125.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/157952264581?_skw=Sunset+Riders&hash=item24c6b04985:g:-IYAAeSwgfBqGbk6",
+    "search_label": "Sunset Riders SNES",
+    "search_query": "Sunset Riders",
+    "rejection": "above_max",
+    "min_price": 51.0,
+    "max_price": 90.0,
+    "first_recorded_at": "2026-11-30T22:35:12.380090+00:00"
   }
 }
