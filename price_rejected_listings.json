@@ -35007,5 +35007,18 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-11-30T20:10:13.437502+00:00"
+  },
+  "v1|377690492025|0": {
+    "item_id": "v1|377690492025|0",
+    "title": "Sony Walkman WM-FX195 Portable Cassette Player AM FM Radio Mega Bass For Repair",
+    "price": 34.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/377690492025?_skw=sony+wm-FX195&hash=item57f01b8c79:g:yqIAAeSwVKBq4tc7",
+    "search_label": "sony wm-FX195 Walkman",
+    "search_query": "sony wm-FX195",
+    "rejection": "above_max",
+    "min_price": 9.0,
+    "max_price": 30.0,
+    "first_recorded_at": "2026-11-30T20:55:11.529335+00:00"
   }
 }
