@@ -35241,5 +35241,31 @@
     "min_price": 54.0,
     "max_price": 60.0,
     "first_recorded_at": "2026-12-01T02:45:13.615372+00:00"
+  },
+  "v1|227640716318|0": {
+    "item_id": "v1|227640716318|0",
+    "title": "Castlevania Legacy of Darkness (Nintendo 64 N64, 1999) Cart Only",
+    "price": 149.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/227640716318?_skw=Castlevania+Legacy+of+Darkness&hash=item350071ac1e:g:sHsAAeSw~xtrDgbI",
+    "search_label": "Castlevania Legacy of Darkness n64",
+    "search_query": "Castlevania Legacy of Darkness",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 130.0,
+    "first_recorded_at": "2026-12-01T06:00:21.913195+00:00"
+  },
+  "v1|820420095033|0": {
+    "item_id": "v1|820420095033|0",
+    "title": "Capcom Mega Man X2 (Mega Man X) Nintendo SNES Cartridge NTSC-U/C US/Canada",
+    "price": 185.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820420095033?_skw=Mega+Man+X2&hash=itembf04d92c39:g:UlcAAeSwvVZrDlcK",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-01T06:00:21.913195+00:00"
   }
 }
