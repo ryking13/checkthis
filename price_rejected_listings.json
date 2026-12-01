@@ -35514,5 +35514,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-01T21:25:13.112551+00:00"
+  },
+  "v1|940137799258|0": {
+    "item_id": "v1|940137799258|0",
+    "title": "Starcraft 64 Nintendo 64 N64 - AUTHENTIC Cart Only Excellent Condition",
+    "price": 130.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/940137799258?_skw=StarCraft+64&hash=itemdae4945e5a:g:~p8AAeSwwrxrDz79",
+    "search_label": "StarCraft 64",
+    "search_query": "StarCraft 64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-01T21:50:15.328261+00:00"
   }
 }
