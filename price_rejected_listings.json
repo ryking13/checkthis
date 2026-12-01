@@ -35384,5 +35384,31 @@
     "min_price": 39.0,
     "max_price": 155.0,
     "first_recorded_at": "2026-12-01T18:35:14.831787+00:00"
+  },
+  "v1|117552668055|0": {
+    "item_id": "v1|117552668055|0",
+    "title": "Apple 2022 Apple TV 4K, 128GB, Black (3rd generation), Wi-Fi remote is broken",
+    "price": 179.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/117552668055?_skw=apple+tv+4k+3rd&hash=item1b5eaf5d97:g:j74AAeSw5F9pn1Q1",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-01T19:00:18.033011+00:00"
+  },
+  "v1|117552667330|0": {
+    "item_id": "v1|117552667330|0",
+    "title": "Apple 2022 Apple TV 4K, 64GB, Black (3rd generation), Wi-Fi remote is broken",
+    "price": 149.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/117552667330?_skw=apple+tv+4k+3rd&hash=item1b5eaf5ac2:g:j74AAeSw5F9pn1Q1",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-01T19:00:18.033011+00:00"
   }
 }
