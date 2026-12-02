@@ -235,6 +235,15 @@ ITEMS = [
         "every_n_runs": 3
     },
     {
+        "label": "sony wm-F100 Walkman",
+        "query": "sony wm-F100",
+        "max_price": 125,
+        "min_price": 25,
+        "require_words": ["sony", "walkman"],
+        "require_any": ["wm-f100", "wm f100", "wmf100"],
+        "every_n_runs": 6
+    },
+    {
         "label": "sony wm-FX190 Walkman",
         "query": "sony wm-FX190",
         "max_price": 30,
