@@ -192,20 +192,19 @@ ITEMS = [
     {
         "label": "Sony WM-FS111 Sport Walkman FM Radio",
         "query": "Sony WM-FS111 Walkman",
-        "max_price": 65,
-        "min_price": 20,
-        "require_words": ["sony", "walkman"],
-        "require_any": ["wm-fs111", "wm fs111", "wmfs111"],
-        "exclude_words": ["parts", "repair", "broken", "non-working", "not working", "not work", "read"],
-        "every_n_runs": 3
-    },
-    {
-        "label": "Sony WM-FS111 Sport Walkman FM Radio",
-        "query": "Sony WM-FS111 Walkman",
         "max_price": 30,
         "min_price": 9,
         "require_words": ["sony", "walkman"],
         "require_any": ["wm-fs111", "wm fs111", "wmfs111"],
+        "every_n_runs": 3
+    },
+    {
+        "label": "Sony WM-FS191 Sport Walkman FM Radio",
+        "query": "Sony WM-FS191 Walkman",
+        "max_price": 30,
+        "min_price": 9,
+        "require_words": ["sony", "walkman"],
+        "require_any": ["wm-fs191", "wm fs191", "wmfs191"],
         "every_n_runs": 3
     },
     {
@@ -215,6 +214,24 @@ ITEMS = [
         "min_price": 9,
         "require_words": ["sony", "walkman"],
         "require_any": ["wm-fx195", "wm fx195", "wmfx195"],
+        "every_n_runs": 3
+    },
+    {
+        "label": "sony wm-F41 Walkman",
+        "query": "sony wm-FX41",
+        "max_price": 56,
+        "min_price": 15,
+        "require_words": ["sony", "walkman"],
+        "require_any": ["wm-f41", "wm fx41", "wmfx41"],
+        "every_n_runs": 3
+    },
+    {
+        "label": "sony wm-F8 Walkman",
+        "query": "sony wm-F8",
+        "max_price": 61,
+        "min_price": 15,
+        "require_words": ["sony", "walkman"],
+        "require_any": ["wm-f8", "wm f8", "wmf8"],
         "every_n_runs": 3
     },
     {
