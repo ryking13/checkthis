@@ -35566,5 +35566,18 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-12-01T23:20:21.637042+00:00"
+  },
+  "v1|407403259662|0": {
+    "item_id": "v1|407403259662|0",
+    "title": "StarCraft 64 (Nintendo 64, 2000) Authentic! Tested Working Condition!!!",
+    "price": 124.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/407403259662?_skw=StarCraft+64&hash=item5edb20670e:g:RyMAAeSwi01rD14F",
+    "search_label": "StarCraft 64",
+    "search_query": "StarCraft 64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-02T00:00:19.524346+00:00"
   }
 }
