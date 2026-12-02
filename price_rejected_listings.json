@@ -35592,5 +35592,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-02T00:05:20.470387+00:00"
+  },
+  "v1|237214745031|0": {
+    "item_id": "v1|237214745031|0",
+    "title": "Pokemon Stadium 2 (Nintendo 64, N64) Authentic Tested Working Cart Only",
+    "price": 88.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/237214745031?_skw=pokemon+stadium+2&hash=item373b19c1c7:g:iRcAAeSwgmdrC6af",
+    "search_label": "Pokemon Stadium 2 (need $50 or less)",
+    "search_query": "pokemon stadium 2",
+    "rejection": "above_max",
+    "min_price": 54.0,
+    "max_price": 60.0,
+    "first_recorded_at": "2026-12-02T00:20:16.275442+00:00"
   }
 }
