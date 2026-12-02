@@ -36255,5 +36255,18 @@
     "min_price": 100.0,
     "max_price": 135.0,
     "first_recorded_at": "2026-12-02T16:55:14.139182+00:00"
+  },
+  "v1|267861348063|0": {
+    "item_id": "v1|267861348063|0",
+    "title": "Seinfeld George Costanza Nap Bobblehead New York Yankees Plastic Boxed",
+    "price": 175.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/267861348063?_skw=George+Costanza+Nap+Bobble+Head&hash=item3e5dc7cedf:g:PJsAAeSwgHtrEFDP",
+    "search_label": "Yankees Seinfeld George Costanza Nap Bobble Head",
+    "search_query": "George Costanza Nap Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 120.0,
+    "first_recorded_at": "2026-12-02T17:20:16.084175+00:00"
   }
 }
