@@ -36372,5 +36372,18 @@
     "min_price": 45.0,
     "max_price": 65.0,
     "first_recorded_at": "2026-12-02T22:50:13.504235+00:00"
+  },
+  "v1|800995011137|0": {
+    "item_id": "v1|800995011137|0",
+    "title": "PSA 8 Alakazam Holo 1999 Pokemon Base Set 1/102",
+    "price": 155.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/800995011137?_skw=1999+Pokemon+Base+Set+Alakazam+1%2F102+Holo+PSA+8&hash=itemba7f05ea41:g:92kAAeSwQ8prEKIS",
+    "search_label": "1999 Pokemon Alakazam 1/102 Holo PSA 8",
+    "search_query": "1999 Pokemon Base Set Alakazam 1/102 Holo PSA 8",
+    "rejection": "above_max",
+    "min_price": 100.0,
+    "max_price": 135.0,
+    "first_recorded_at": "2026-12-02T23:15:21.448746+00:00"
   }
 }
