@@ -35670,5 +35670,31 @@
     "min_price": 51.0,
     "max_price": 90.0,
     "first_recorded_at": "2026-12-02T00:40:14.291758+00:00"
+  },
+  "v1|960263128984|0": {
+    "item_id": "v1|960263128984|0",
+    "title": "Apple TV 4K 3rd Gen. 128GB Media Streamer - Black, Wi-Fi + Ethernet",
+    "price": 155.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/960263128984?_skw=apple+tv+4k+3rd&hash=itemdf94248798:g:yDAAAeSwKnRrD4Bu",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-02T02:35:12.703452+00:00"
+  },
+  "v1|307313327610|0": {
+    "item_id": "v1|307313327610|0",
+    "title": "Mega Man X2 SNES Cartridge Only Authentic SNS-ARXE-USA",
+    "price": 195.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/307313327610?_skw=Mega+Man+X2&hash=item478d4d3dfa:g:2VEAAeSwSbxrD4Il",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-02T02:35:12.703452+00:00"
   }
 }
