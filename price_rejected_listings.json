@@ -36541,5 +36541,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-03T16:05:14.625613+00:00"
+  },
+  "v1|137981788572|0": {
+    "item_id": "v1|137981788572|0",
+    "title": "Apple TV 4K 3rd Gen. 128GB Media Streamer - Black, Wi-Fi + Ethernet",
+    "price": 209.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/137981788572?_skw=apple+tv+4k+3rd&hash=item20205b019c:g:zVAAAeSwasRrEE~P",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-03T17:15:17.199731+00:00"
   }
 }
