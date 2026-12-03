@@ -36619,5 +36619,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-03T20:10:14.261150+00:00"
+  },
+  "v1|880175602277|0": {
+    "item_id": "v1|880175602277|0",
+    "title": "Apple 3rd Gen MW5G3AM/A Remote Control Silver USB-C Handheld for TV HD & 4K",
+    "price": 49.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/880175602277?_skw=apple+tv+4k+3rd&hash=itemccee8dda65:g:pJQAAeSwrSFrEb7K",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "below_min",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-03T20:25:13.437191+00:00"
   }
 }
