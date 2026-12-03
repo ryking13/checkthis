@@ -36554,5 +36554,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-03T17:15:17.199731+00:00"
+  },
+  "v1|397639320851|0": {
+    "item_id": "v1|397639320851|0",
+    "title": "Mega Man X2 (SNES, 1995)",
+    "price": 180.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/397639320851?_skw=Mega+Man+X2&hash=item5c95268513:g:10EAAeSwDGVpm6nn",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-03T17:20:17.039701+00:00"
   }
 }
