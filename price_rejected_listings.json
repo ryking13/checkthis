@@ -36658,5 +36658,18 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-12-03T21:25:14.210669+00:00"
+  },
+  "v1|237225824983|0": {
+    "item_id": "v1|237225824983|0",
+    "title": "2018-19 Panini Prizm Luka Doncic #280 Rookie RC PSA 10 GEM MINT Mavericks A1",
+    "price": 299.98,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/237225824983?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item373bc2d2d7:g:rDQAAeSwtF1rEd5G",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-03T21:30:24.232419+00:00"
   }
 }
