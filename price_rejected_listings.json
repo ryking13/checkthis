@@ -36515,5 +36515,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-03T10:00:23.574975+00:00"
+  },
+  "v1|237225346140|0": {
+    "item_id": "v1|237225346140|0",
+    "title": "Apple TV 4K 128GB Wi‑Fi + Ethernet 4K  3rd gen HDR Media For Repair Or Parts",
+    "price": 50.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/237225346140?_skw=apple+tv+4k+3rd&hash=item373bbb845c:g:XyoAAeSwXg1rEYzs",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "below_min",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-03T15:45:16.644437+00:00"
   }
 }
