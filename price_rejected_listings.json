@@ -36411,5 +36411,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-03T02:05:12.552117+00:00"
+  },
+  "v1|820428817858|0": {
+    "item_id": "v1|820428817858|0",
+    "title": "SONY SPORTS WM-FS191 Walkman AM FM CASSETTE All Working",
+    "price": 34.95,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820428817858?_skw=Sony+WM-FS191+Walkman&hash=itembf055e45c2:g:UlwAAeSwID1rENfq",
+    "search_label": "Sony WM-FS191 Sport Walkman FM Radio",
+    "search_query": "Sony WM-FS191 Walkman",
+    "rejection": "above_max",
+    "min_price": 9.0,
+    "max_price": 30.0,
+    "first_recorded_at": "2026-12-03T03:00:18.553327+00:00"
   }
 }
