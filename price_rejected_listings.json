@@ -36944,5 +36944,31 @@
     "min_price": 39.0,
     "max_price": 155.0,
     "first_recorded_at": "2026-12-04T20:05:12.352951+00:00"
+  },
+  "v1|920219101743|0": {
+    "item_id": "v1|920219101743|0",
+    "title": "Sony Walkman WM-F100 II AM/FM Radio Cassette Player Auto Reverse Dolby NR",
+    "price": 127.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/920219101743?_skw=sony+wm-F100&hash=itemd641552a2f:g:e9EAAeSwPMdrEyud",
+    "search_label": "sony wm-F100 Walkman",
+    "search_query": "sony wm-F100",
+    "rejection": "above_max",
+    "min_price": 25.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-04T21:40:25.453225+00:00"
+  },
+  "v1|287780132342|0": {
+    "item_id": "v1|287780132342|0",
+    "title": "Game Only Mega Man X2 Super Nintendo",
+    "price": 200.39,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287780132342?_skw=Mega+Man+X2&hash=item43010855f6:g:XBQAAeSwIcJrEzF~",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-04T21:40:25.453225+00:00"
   }
 }
