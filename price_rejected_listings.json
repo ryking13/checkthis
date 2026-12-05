@@ -37243,5 +37243,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-05T23:15:12.121375+00:00"
+  },
+  "v1|900149046224|0": {
+    "item_id": "v1|900149046224|0",
+    "title": "APPLE TV 4K 3RD GEN WI-FI + ETHERNET MODEL A2843",
+    "price": 199.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/900149046224?_skw=apple+tv+4k+3rd&hash=itemd195106bd0:g:NkcAAeSw9nBrFJsj",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-05T23:20:13.099572+00:00"
   }
 }
