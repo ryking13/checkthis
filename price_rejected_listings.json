@@ -37100,5 +37100,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-05T03:30:15.166209+00:00"
+  },
+  "v1|128234327463|0": {
+    "item_id": "v1|128234327463|0",
+    "title": "Capcom Mega Man X2 (Super Nintendo SNES) Mega Man Series NTSC-U/C KA",
+    "price": 230.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/128234327463?_skw=Mega+Man+X2&hash=item1ddb5c8da7:g:QaIAAeSw9~JrE57H",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-05T06:00:20.826674+00:00"
   }
 }
