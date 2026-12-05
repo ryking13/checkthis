@@ -37126,5 +37126,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-05T07:00:28.567543+00:00"
+  },
+  "v1|227647976425|0": {
+    "item_id": "v1|227647976425|0",
+    "title": "StarCraft 64 (Nintendo 64, 2000) Authentic Collectable vintage game cartridge",
+    "price": 129.95,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/227647976425?_skw=StarCraft+64&hash=item3500e073e9:g:fXgAAeSwPztrE--2",
+    "search_label": "StarCraft 64",
+    "search_query": "StarCraft 64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-05T12:00:19.581853+00:00"
   }
 }
