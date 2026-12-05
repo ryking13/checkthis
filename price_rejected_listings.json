@@ -37048,5 +37048,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-05T01:45:14.947047+00:00"
+  },
+  "v1|920219924354|0": {
+    "item_id": "v1|920219924354|0",
+    "title": "Mega Man X2 Super Nintendo SNES Authentic Cartridge Only Tested Game",
+    "price": 179.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/920219924354?_skw=Mega+Man+X2&hash=itemd64161b782:g:9kkAAeSwpJRrE3EQ",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-05T02:20:16.238965+00:00"
   }
 }
