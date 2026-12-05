@@ -37230,5 +37230,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-05T22:40:12.824298+00:00"
+  },
+  "v1|820441962348|0": {
+    "item_id": "v1|820441962348|0",
+    "title": "Apple TV 4K 2022 2160p Wi‑Fi Media Streamer 3rd G /64 G",
+    "price": 150.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820441962348?_skw=apple+tv+4k+3rd&hash=itembf0626d76c:g:KZsAAeSwCBBrFJiL",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-05T23:15:12.121375+00:00"
   }
 }
