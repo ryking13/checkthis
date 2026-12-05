@@ -37204,5 +37204,18 @@
     "min_price": 39.0,
     "max_price": 100.0,
     "first_recorded_at": "2026-12-05T19:20:13.071158+00:00"
+  },
+  "v1|920222510905|0": {
+    "item_id": "v1|920222510905|0",
+    "title": "Mega Man X2 Snes Cartridge Only",
+    "price": 167.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/920222510905?_skw=Mega+Man+X2&hash=itemd641892f39:g:TvsAAeSwyfFrFHVG",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-05T20:40:20.614431+00:00"
   }
 }
