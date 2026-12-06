@@ -37412,5 +37412,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-06T08:00:17.097005+00:00"
+  },
+  "v1|237231220492|0": {
+    "item_id": "v1|237231220492|0",
+    "title": "Apple TV 4K 3rd Generation WiFi + Ethernet 128GB (MN893LL/A) - Black",
+    "price": 179.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/237231220492?_skw=apple+tv+4k+3rd&hash=item373c15270c:g:aHIAAeSwrXtrFWXT&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7llFQVBYyoQFtRcXJ%2BCJP3c1Xc2Z9%2BBqaYNBEjbPPDFM8fwonm9UzeXJ1AtwAJA4tGNAJNOdnjekggTsjuzyYnh%2Bvh8%2FpZt25AVMcP%2FaXDYzcjoTebNgWtPHqjoSYwtGzHuLnM0WjSygppX%2BcFAgS2egOQCIi6DEIIFdA61RUJVgwptsgtohROjzfqoVGIcKDOKTk8L2yyAv0NiVIi6QSu0w0H0ycGiq21BwfXP4GXE%2F928VKsRQKF4R1vLBFpZXyE7g2cILmgcHGnZ6XspVbbenx4x4xwEiPlejwmxFLZs1w%3D%3D",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-06T13:50:14.018459+00:00"
   }
 }
