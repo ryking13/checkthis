@@ -37490,5 +37490,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-06T19:00:25.765946+00:00"
+  },
+  "v1|960281534904|0": {
+    "item_id": "v1|960281534904|0",
+    "title": "APPLE iPOD CLASSIC 7TH GEN 160GB GRAY - MB562LL/A - TESTED GOOD",
+    "price": 129.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/960281534904?_skw=ipod+classic+7th+gen&hash=itemdf953d61b8:g:PrAAAeSw6strFdR-",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-06T21:45:12.426767+00:00"
   }
 }
