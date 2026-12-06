@@ -37386,5 +37386,18 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-12-06T06:00:19.626909+00:00"
+  },
+  "v1|137989027163|0": {
+    "item_id": "v1|137989027163|0",
+    "title": "Seinfeld George Costanza Bubble Coat Bobblehead Brooklyn Cyclones SGA New",
+    "price": 74.95,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/137989027163?_skw=cyclones+Seinfeld+George+Costanza+coat+Bobble+Head&hash=item2020c9755b:g:bBYAAeSwJZNrFNtw",
+    "search_label": "Seinfeld George Costanza coat Bobble Head",
+    "search_query": "cyclones Seinfeld George Costanza coat Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 55.0,
+    "first_recorded_at": "2026-12-06T07:00:16.211859+00:00"
   }
 }
