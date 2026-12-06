@@ -37438,5 +37438,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-06T14:55:13.244408+00:00"
+  },
+  "v1|237231294951|0": {
+    "item_id": "v1|237231294951|0",
+    "title": "Apple iPod Classic 7th Gen 160GB Space Gray MC297LL/A",
+    "price": 159.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/237231294951?_skw=ipod+classic+7th+gen&hash=item373c1649e7:g:4rUAAeSwV9lrFKCE",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-06T15:10:22.555542+00:00"
   }
 }
