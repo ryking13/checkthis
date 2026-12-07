@@ -37568,5 +37568,18 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-12-06T23:10:12.765824+00:00"
+  },
+  "v1|840198251235|0": {
+    "item_id": "v1|840198251235|0",
+    "title": "Apple iPod Classic 7th Generation 160GB Space Gray Model A1238 Tested Working",
+    "price": 135.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/840198251235?_skw=ipod+classic+7th+gen&hash=itemc39fb7e2e3:g:9y4AAeSwrdBq~q9B&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k%2BYLNWpMMSC5H%2FVsAGT0POt9k490azXkw0vCqPSHBkG%2BVE33wdvFEf%2FqLIv7TI4jDZscEdD2d9My4yGI9xmxZku31kdjvmvKuLKv%2FkSEzhc2CGd2kGPt1QxblEArcBxS3BheJ79QFvv7yo%2Fvvo5fL4TNYLvSQkPlzrHukRUxBkqvjqT%2BiuUaqr06afNCeLHCIRu10aiCrOM2T38yWAvnwx%2FiGA79%2BObmbpJpAoUM4%2FK2JPvyGql0SESICTzDlFkG%2B4Occc%2FAMXXjtay8WpHJ2RtjFcs03eQRWoTrlnXv9JAQ%3D%3D",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-07T00:00:17.398000+00:00"
   }
 }
