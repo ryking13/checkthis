@@ -37672,5 +37672,44 @@
     "min_price": 15.0,
     "max_price": 61.0,
     "first_recorded_at": "2026-12-07T05:00:19.483944+00:00"
+  },
+  "v1|820447065530|0": {
+    "item_id": "v1|820447065530|0",
+    "title": "New York Yankees Seinfeld George Costanza Nap Bobblehead 8/21/2025",
+    "price": 149.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820447065530?_skw=George+Costanza+Nap+Bobble+Head&hash=itembf0674b5ba:g:tZwAAeSw0XhrFjOb",
+    "search_label": "Yankees Seinfeld George Costanza Nap Bobble Head",
+    "search_query": "George Costanza Nap Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 120.0,
+    "first_recorded_at": "2026-12-07T06:00:19.880270+00:00"
+  },
+  "v1|287784457566|0": {
+    "item_id": "v1|287784457566|0",
+    "title": "Ogre Battle 64: Person of Lordly Caliber (Nintendo 64, 2000) N64",
+    "price": 199.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287784457566?_skw=Ogre+Battle+64&hash=item43014a555e:g:zWsAAeSwFoBq~TvM",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "above_max",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-07T06:00:19.880270+00:00"
+  },
+  "v1|880144917802|0": {
+    "item_id": "v1|880144917802|0",
+    "title": "Ogre Battle 64: Person of Lordly Caliber (Nintendo 64, 2000)",
+    "price": 160.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/880144917802?_skw=Ogre+Battle+64&hash=itemccecb9a52a:g:ZugAAeSwmq1rA4LS",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "above_max",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-07T06:00:19.880270+00:00"
   }
 }
