@@ -37841,5 +37841,31 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-07T20:25:26.790665+00:00"
+  },
+  "v1|237233821917|0": {
+    "item_id": "v1|237233821917|0",
+    "title": "Apple TV 4K 3rd Gen WiFi + Ethernet 128GB [ Model A2843 ]",
+    "price": 199.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/237233821917?_skw=apple+tv+4k+3rd&hash=item373c3cd8dd:g:PWIAAeSwq4trFxb~",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-07T20:40:13.656510+00:00"
+  },
+  "v1|860213202474|0": {
+    "item_id": "v1|860213202474|0",
+    "title": "Ogre Battle 64: Person of Lordly Caliber Nintendo 64 N64 Authentic tested ",
+    "price": 195.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/860213202474?_skw=Ogre+Battle+64&hash=itemc848b3ce2a:g:0O0AAeSwzexrFxjQ",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "above_max",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-07T20:40:13.656510+00:00"
   }
 }
