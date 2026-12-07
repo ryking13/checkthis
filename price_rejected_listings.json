@@ -37646,5 +37646,18 @@
     "min_price": 100.0,
     "max_price": 135.0,
     "first_recorded_at": "2026-12-07T03:05:12.925999+00:00"
+  },
+  "v1|366864898941|0": {
+    "item_id": "v1|366864898941|0",
+    "title": "iPod Model:A1238 7thGEN 160GB Blk Tested Good 9-11Hr Battery w/26202-Songs Read!",
+    "price": 176.8,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/366864898941?_skw=ipod+classic+7th+gen&hash=item556ada1b7d:g:xeIAAeSweuBrFiv5",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-07T03:55:12.753473+00:00"
   }
 }
