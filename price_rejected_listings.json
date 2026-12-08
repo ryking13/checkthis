@@ -38166,5 +38166,18 @@
     "min_price": null,
     "max_price": 100.0,
     "first_recorded_at": "2026-12-08T21:20:15.822877+00:00"
+  },
+  "v1|366868877556|0": {
+    "item_id": "v1|366868877556|0",
+    "title": "Sony Walkman WM F8 F5 F10 8 DC2 16 SRF 22W A1 20W SEQ-50 1985 catalog ad page",
+    "price": 9.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/366868877556?_skw=sony+wm-F8&hash=item556b16d0f4:g:7HUAAeSwgwFrGHHT",
+    "search_label": "sony wm-F8 Walkman",
+    "search_query": "sony wm-F8",
+    "rejection": "below_min",
+    "min_price": 15.0,
+    "max_price": 61.0,
+    "first_recorded_at": "2026-12-08T21:25:14.844814+00:00"
   }
 }
