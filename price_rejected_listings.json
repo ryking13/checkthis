@@ -38192,5 +38192,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-08T21:30:16.503531+00:00"
+  },
+  "v1|206756184200|0": {
+    "item_id": "v1|206756184200|0",
+    "title": "Apple IPod Classic 7th Gen 160GB Black /Dark Gray WORKING",
+    "price": 153.5,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/206756184200?_skw=ipod+classic+7th+gen&hash=item3023a10088:g:sl4AAeSw4dFrGHrd",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-08T21:55:12.856808+00:00"
   }
 }
