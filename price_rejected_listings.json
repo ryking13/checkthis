@@ -38348,5 +38348,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-09T07:00:20.264528+00:00"
+  },
+  "v1|880191785668|0": {
+    "item_id": "v1|880191785668|0",
+    "title": "Sony Walkman Sports WM-FS111 Am Fm Radio Cassette Player Vintage For Parts!",
+    "price": 34.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/880191785668?_skw=Sony+WM-FS111+Walkman&hash=itemccef84cac4:g:tQ4AAeSwjNRrGRRW",
+    "search_label": "Sony WM-FS111 Sport Walkman FM Radio",
+    "search_query": "Sony WM-FS111 Walkman",
+    "rejection": "above_max",
+    "min_price": 9.0,
+    "max_price": 30.0,
+    "first_recorded_at": "2026-12-09T10:00:19.454472+00:00"
   }
 }
