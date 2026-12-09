@@ -38491,5 +38491,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-09T21:25:21.062630+00:00"
+  },
+  "v1|287789874639|0": {
+    "item_id": "v1|287789874639|0",
+    "title": "PSA 8 Mewtwo 10/102 Holo - Base Set - VINTAGE POKEMON 1999",
+    "price": 190.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287789874639?_skw=1999+Pokemon+Base+Set+Mewtwo+10%2F102+Holo+PSA+8&hash=item43019cfdcf:g:vfsAAeSwWhBrGc0Q",
+    "search_label": "1999 Pokemon Mewtwo 10/102 Holo PSA 8",
+    "search_query": "1999 Pokemon Base Set Mewtwo 10/102 Holo PSA 8",
+    "rejection": "above_max",
+    "min_price": 100.0,
+    "max_price": 160.0,
+    "first_recorded_at": "2026-12-09T22:00:17.971552+00:00"
   }
 }
