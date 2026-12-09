@@ -38452,5 +38452,18 @@
     "min_price": 39.0,
     "max_price": 100.0,
     "first_recorded_at": "2026-12-09T19:45:25.932144+00:00"
+  },
+  "v1|237238324571|0": {
+    "item_id": "v1|237238324571|0",
+    "title": "Apple TV 4K 128GB 3rd Generation",
+    "price": 189.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/237238324571?_skw=apple+tv+4k+3rd&hash=item373c818d5b:g:oPQAAeSwntdrGbZm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kPU0zEqNa%2BKjPPLEfIWj9Dy19CtsWN3g3jaB%2FiV%2BRi%2FqyuOSfy2olomBYmRx3Ab8TetHgy--7WypmmzHd0HR7lRIp4FqHLGAWl38ucykMvkz%2BjVZ4Il%2BajDQuchfOf43PNAvZjzWFZuhgix699hs4u3%2BPjou6Tx2btIvMUX3Lb%2BuWX3zyHOtpbVOvw%2F4RIJz1eokA%2F2jQuAVFZ%2B%2Bfc451yYZDfjf1CUN9phIovRmKt8EUE%2Fa2W4UpG%2F2KjJj22zZ1jK5uW7Uz%2FnA8uDypWdonbD0NNT9v1A7PEK%2FRoHYoqDQ%3D%3D",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-09T20:25:13.870281+00:00"
   }
 }
