@@ -38270,5 +38270,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-09T00:35:12.258198+00:00"
+  },
+  "v1|198855085623|497722892067": {
+    "item_id": "v1|198855085623|497722892067",
+    "title": "Apple iPod Classic 7th Gen 120GB 160GB NEW BATTERY Used Tested Choose Color",
+    "price": 149.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/198855085623?_skw=ipod+classic+7th+gen&hash=item2e4cafce37:g:GHAAAeSwRBRrCPwc&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mIyT2OFD4M43OP4%2BW8NH8HrJ7Hk%2F9aOVXJQrmXlIRa77oiu0FFpx3YJ8p5keANMwDL2%2FexoESaw7xZ9C9oVKaMjiVFZvRdD%2FM8on%2BKGyBRTkqv90lc%2FDAIM3g2Fttfoh5Dj7u1hKmxiDAEdpJZLSuHugAcawB2AiSDcmvvaqUepWHAI%2FLXgJsYJw8R7DfcR1yNt8bAx8s%2B%2FUfC9QpsbTP17DOieen3NHnp1ZJF8Z1Sf75e3EpqHakaT8bSIAmakSXdEFfFztWyqlPVYwZnDiiSWVeHsWKVY7xRdMnasfdsNA%3D%3D",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-09T01:00:16.617133+00:00"
   }
 }
