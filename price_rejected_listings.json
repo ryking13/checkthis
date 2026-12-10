@@ -38738,5 +38738,18 @@
     "min_price": 39.0,
     "max_price": 100.0,
     "first_recorded_at": "2026-12-10T19:25:13.562034+00:00"
+  },
+  "v1|307326918915|0": {
+    "item_id": "v1|307326918915|0",
+    "title": "Low Mileage Apple iPod Classic 7th Gen 160GB Silver A1238 TESTED ",
+    "price": 182.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/307326918915?_skw=ipod+classic+7th+gen&hash=item478e1ca103:g:lGUAAeSwGPFrGbCQ",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-10T19:35:15.109328+00:00"
   }
 }
