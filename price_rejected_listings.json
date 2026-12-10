@@ -38582,5 +38582,18 @@
     "min_price": 39.0,
     "max_price": 155.0,
     "first_recorded_at": "2026-12-10T03:55:12.798644+00:00"
+  },
+  "v1|237239698984|0": {
+    "item_id": "v1|237239698984|0",
+    "title": "Castlevania: Legacy of Darkness (Nintendo 64, N64, 1999) 100% Authentic - Tested",
+    "price": 184.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/237239698984?_skw=Castlevania+Legacy+of+Darkness&hash=item373c968628:g:~lkAAeSwFytrGnZI&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mMmhqwEueN9iiwVLlYQ3XC4cSAntkfg1DLKqGJ5RKp1qOUJ7t6pj6XC86MLxYY3f4I%2BcWnhLnhb3Gz4wVf9LBFMVWvvixMQ8wZ%2FI9W3UlKMdl%2FWIIUz7KaZ5V3d1B6p6bVm6jXnMrYO5CeaCQKJYe%2FNmMxqGhCkfQubKyKVqHVUPtlgztgM9OIdLEVMgd2NYakOJXFbiAwpx4yElAis9yd6N%2FDWPwBRMcesmLo9Xil5w%2FGAU3%2F1PZCtJCNJsvlV2OuU6rAetuWNpMijfd9nmp3FfXRbqWto8zb253biOwZOMN0X%2B6U54nxRGJ1pAg--3o%3D",
+    "search_label": "Castlevania Legacy of Darkness n64",
+    "search_query": "Castlevania Legacy of Darkness",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 130.0,
+    "first_recorded_at": "2026-12-10T12:00:21.487408+00:00"
   }
 }
