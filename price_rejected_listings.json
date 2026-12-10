@@ -38543,5 +38543,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-10T01:05:21.156389+00:00"
+  },
+  "v1|407423158881|0": {
+    "item_id": "v1|407423158881|0",
+    "title": "Sony Walkman WM-F8 AM/FM Stereo Cassette Player Headphone Jack Silver/Black",
+    "price": 84.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/407423158881?_skw=sony+wm-F8&hash=item5edc500a61:g:6sEAAeSwXvprGf1H",
+    "search_label": "sony wm-F8 Walkman",
+    "search_query": "sony wm-F8",
+    "rejection": "above_max",
+    "min_price": 15.0,
+    "max_price": 61.0,
+    "first_recorded_at": "2026-12-10T01:25:12.346790+00:00"
   }
 }
