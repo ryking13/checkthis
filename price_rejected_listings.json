@@ -38803,5 +38803,31 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-10T22:25:13.631689+00:00"
+  },
+  "v1|840207171653|0": {
+    "item_id": "v1|840207171653|0",
+    "title": "Apple TV 4K 3rd Gen Wi-Fi Ethernet 128GB Media Streamer",
+    "price": 152.5,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/840207171653?_skw=apple+tv+4k+3rd&hash=itemc3a0400045:g:GW4AAeSwJyBrGeFj&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lcoB7tTiZV7osdwF%2B8kPMvWLhRjMyW8%2FprARXhL8Hr5JPaqHPz8%2BSZN5YQ%2F%2BM5egls450q%2B7ifjnxaByCs6B622tcY%2BnPinhGKZS9lhr8vinsdT13wBEATmQrUichgUBiuaT7qyNmF%2B%2FQH4cJycpyQ%2FCIgKrSp7HaDKPov6mwtl6HECd6A7SCvM9Bbkh76U54%2BbUwBmz77%2BHUqqtMOszrjda4RJeQr05VHATNXZcJ%2Fjed6sXyezAKrgfQFLVbfAkZdpsG5eiAIfAMOsrnn%2Bofc7sfMkurIwXzCcewBHMwFhQ%3D%3D",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-10T23:25:22.627845+00:00"
+  },
+  "v1|137999126285|0": {
+    "item_id": "v1|137999126285|0",
+    "title": "2018 Panini Prizm Luka Dončić #280 Rookie RC PSA 10!!! 🐴🤠⭐️",
+    "price": 275.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/137999126285?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item2021638f0d:g:ouEAAeSwqg9rGzEM",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-10T23:25:22.627845+00:00"
   }
 }
