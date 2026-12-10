@@ -38595,5 +38595,18 @@
     "min_price": 39.0,
     "max_price": 130.0,
     "first_recorded_at": "2026-12-10T12:00:21.487408+00:00"
+  },
+  "v1|267094941268|0": {
+    "item_id": "v1|267094941268|0",
+    "title": "1996 Topps Steve Nash RC PSA 10 Gem Mint #182 Rookie Card Phoenix Suns HOF",
+    "price": 129.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/267094941268?_skw=Steve+Nash+1996+Topps+182+psa+10&hash=item3e30195e54:g:-T0AAOSwLqxnWkK3",
+    "search_label": "Steve Nash 1996 Topps #182 PSA 10",
+    "search_query": "Steve Nash 1996 Topps 182 psa 10",
+    "rejection": "above_max",
+    "min_price": 50.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-10T13:50:14.873547+00:00"
   }
 }
