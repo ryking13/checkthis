@@ -38751,5 +38751,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-10T19:35:15.109328+00:00"
+  },
+  "v1|377722005150|0": {
+    "item_id": "v1|377722005150|0",
+    "title": "Castlevania: Legacy of Darkness (Nintendo 64 N64) Video Game Cartridge Authentic",
+    "price": 139.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/377722005150?_skw=Castlevania+Legacy+of+Darkness&hash=item57f1fc669e:g:FxkAAeSwirRrGxjz",
+    "search_label": "Castlevania Legacy of Darkness n64",
+    "search_query": "Castlevania Legacy of Darkness",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 130.0,
+    "first_recorded_at": "2026-12-10T21:30:18.201417+00:00"
   }
 }
