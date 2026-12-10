@@ -38699,5 +38699,18 @@
     "min_price": 39.0,
     "max_price": 130.0,
     "first_recorded_at": "2026-12-10T18:45:13.536293+00:00"
+  },
+  "v1|820463052521|0": {
+    "item_id": "v1|820463052521|0",
+    "title": "Ogre Battle 64 • NTSC-J • CIB • N64",
+    "price": 30.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820463052521?_skw=Ogre+Battle+64&hash=itembf0768a6e9:g:xioAAeSwQlhrGu39&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mS6erY2JyhOst9Lmfz4AKWSLbWByAEOwe20GgXUuVY8nf7AjWb%2F%2B0oWfYrY7buc6wCW3lOPJCe039HFcDpwV2UHO%2FmoFB5DDyjKoMxsVZlU2Mej9fb5sBv6YMYpOQAiWn4wwW82AXwtSwOu%2BT9AV9s0uC%2BEPcrUOnlOQtU7iOiM%2Bqe1myeXeaY6SVFMhFVPwp%2B0%2Fq%2FaWT3pkpIofoPw%2BjKb58VOAZMTUSqz70K5S4IIOPNRQUXiyyVxkLm5ZcXNLo7GzhnSxYAuHjxlT3sEPv3Ucj4MXTvU%2Fyawd4XqrymAA%3D%3D",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "below_min",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-10T18:55:12.425846+00:00"
   }
 }
