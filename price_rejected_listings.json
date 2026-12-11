@@ -38920,5 +38920,18 @@
     "min_price": 39.0,
     "max_price": 100.0,
     "first_recorded_at": "2026-12-11T01:55:13.033965+00:00"
+  },
+  "v1|377722501318|0": {
+    "item_id": "v1|377722501318|0",
+    "title": "Ogre Battle 64 For Nintendo 64 N64 US Version",
+    "price": 29.25,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/377722501318?_skw=Ogre+Battle+64&hash=item57f203f8c6:g:2bIAAeSw1CBqHtV2",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "below_min",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-11T02:15:17.165018+00:00"
   }
 }
