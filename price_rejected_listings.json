@@ -39128,5 +39128,18 @@
     "min_price": 39.0,
     "max_price": 100.0,
     "first_recorded_at": "2026-12-11T23:10:18.610051+00:00"
+  },
+  "v1|138001622644|0": {
+    "item_id": "v1|138001622644|0",
+    "title": "Seinfeld George Costanza Bobblehead Assistant to the Traveling Secretary Yankees",
+    "price": 145.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/138001622644?_skw=George+Costanza+Traveling+Secretary+Bobble+Head&hash=item202189a674:g:T-kAAeSwBLFrHIX5",
+    "search_label": "Yankees Seinfeld George Costanza Traveling Secretary Bobble Head",
+    "search_query": "George Costanza Traveling Secretary Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-11T23:35:11.084984+00:00"
   }
 }
