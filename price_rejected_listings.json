@@ -38985,5 +38985,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-11T14:45:17.512281+00:00"
+  },
+  "v1|860224962860|0": {
+    "item_id": "v1|860224962860|0",
+    "title": "Super Play Magazine SNES Super Nintendo Issue 30 April 1995 Mega Man X2 ",
+    "price": 34.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/860224962860?_skw=Mega+Man+X2&hash=itemc84967412c:g:xp4AAeSwiLprG3F~",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "below_min",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-11T16:55:14.975406+00:00"
   }
 }
