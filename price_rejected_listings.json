@@ -39037,5 +39037,31 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-11T19:05:17.110494+00:00"
+  },
+  "v1|880198396664|0": {
+    "item_id": "v1|880198396664|0",
+    "title": "Apple TV 4K (2024, 3rd Generation - 64GB)",
+    "price": 199.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/880198396664?_skw=apple+tv+4k+3rd&hash=itemccefe9aaf8:g:19gAAeSwJv5rHEh2",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-11T19:10:13.788922+00:00"
+  },
+  "v1|336938697461|0": {
+    "item_id": "v1|336938697461|0",
+    "title": "Apple iPod classic 7th Generation Silver (160 GB) (NEW BATTERY, LINES ON LCD)",
+    "price": 139.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/336938697461?_skw=ipod+classic+7th+gen&hash=item4e731c82f5:g:08AAAeSwkQ1rHEiZ",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-11T19:10:13.788922+00:00"
   }
 }
