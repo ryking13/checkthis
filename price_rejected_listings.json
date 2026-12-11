@@ -39115,5 +39115,18 @@
     "min_price": 39.0,
     "max_price": 130.0,
     "first_recorded_at": "2026-12-11T23:00:22.488664+00:00"
+  },
+  "v1|227658041002|0": {
+    "item_id": "v1|227658041002|0",
+    "title": "Starcraft 64 Nintendo 64 N64 Game Cartridge Tested Working",
+    "price": 150.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/227658041002?_skw=StarCraft+64&hash=item35017a06aa:g:LYMAAeSwo05rHIDO",
+    "search_label": "StarCraft 64",
+    "search_query": "StarCraft 64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-11T23:10:18.610051+00:00"
   }
 }
