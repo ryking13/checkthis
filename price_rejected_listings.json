@@ -38842,5 +38842,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-11T00:10:26.802258+00:00"
+  },
+  "v1|377722358059|0": {
+    "item_id": "v1|377722358059|0",
+    "title": "Starcraft 64 Nintendo 64 and Two Boxes",
+    "price": 140.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/377722358059?_skw=StarCraft+64&hash=item57f201c92b:g:tJsAAeSwWblrG0gy",
+    "search_label": "StarCraft 64",
+    "search_query": "StarCraft 64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-11T01:00:17.504214+00:00"
   }
 }
