@@ -38946,5 +38946,31 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-11T06:00:21.176367+00:00"
+  },
+  "v1|137999776882|0": {
+    "item_id": "v1|137999776882|0",
+    "title": "Texas Instruments TI-Nspire CX II CAS Graphing Calculator New Battery Tested",
+    "price": 89.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/137999776882?_skw=ti-nspire+cx+ii+cas&hash=item20216d7c72:g:BMgAAeSwSKZrG5jW",
+    "search_label": "TI-Nspire CX II CAS",
+    "search_query": "ti-nspire cx ii cas",
+    "rejection": "above_max",
+    "min_price": 45.0,
+    "max_price": 65.0,
+    "first_recorded_at": "2026-12-11T07:00:20.776799+00:00"
+  },
+  "v1|287792271100|0": {
+    "item_id": "v1|287792271100|0",
+    "title": "Ogre Battle 64: Person of Lordly Caliber (Nintendo 64, 2000) N64",
+    "price": 199.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287792271100?_skw=Ogre+Battle+64&hash=item4301c18efc:g:zWsAAeSwFoBq~TvM",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "above_max",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-11T07:00:20.776799+00:00"
   }
 }
