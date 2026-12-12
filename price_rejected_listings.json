@@ -39323,5 +39323,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-12T20:15:23.143761+00:00"
+  },
+  "v1|168923285041|0": {
+    "item_id": "v1|168923285041|0",
+    "title": "Apple iPod Classic 7th Generation 160GB Black MP3 Player",
+    "price": 130.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/168923285041?_skw=ipod+classic+7th+gen&hash=item27549cc631:g:xNEAAeSwVlJrHava",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-12T20:30:18.327942+00:00"
   }
 }
