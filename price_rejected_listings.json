@@ -39297,5 +39297,31 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-12-12T20:05:12.383965+00:00"
+  },
+  "v1|198864254119|0": {
+    "item_id": "v1|198864254119|0",
+    "title": "2025 NY Yankees George Costanza Nap Bobblehead Seinfeld SGA 8/21/25 NIB",
+    "price": 159.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/198864254119?_skw=George+Costanza+Nap+Bobble+Head&hash=item2e4d3bb4a7:g:IjQAAeSwuoFrHaaT",
+    "search_label": "Yankees Seinfeld George Costanza Nap Bobble Head",
+    "search_query": "George Costanza Nap Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 120.0,
+    "first_recorded_at": "2026-12-12T20:15:23.143761+00:00"
+  },
+  "v1|336938753548|0": {
+    "item_id": "v1|336938753548|0",
+    "title": "Apple TV 4K (3rd Gen) 64GB Wi‑Fi 4K HDR WiFi only ",
+    "price": 200.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/336938753548?_skw=apple+tv+4k+3rd&hash=item4e731d5e0c:g:9QgAAeSwxjtrHFef",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-12T20:15:23.143761+00:00"
   }
 }
