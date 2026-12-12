@@ -39154,5 +39154,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-12T00:05:14.082208+00:00"
+  },
+  "v1|377725602104|0": {
+    "item_id": "v1|377725602104|0",
+    "title": "Apple TV 4K A2843 128GB (3rd Gen) Wi-Fi + Ethernet - Good - Refurbished",
+    "price": 210.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/377725602104?_skw=apple+tv+4k+3rd&hash=item57f2334938:g:9dAAAeSwTW1rHK~V",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-12T02:25:11.392912+00:00"
   }
 }
