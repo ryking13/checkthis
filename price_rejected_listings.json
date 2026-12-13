@@ -39440,5 +39440,31 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-12-13T05:00:28.931784+00:00"
+  },
+  "v1|138004581969|0": {
+    "item_id": "v1|138004581969|0",
+    "title": "Panini 2018-19 Prizm Luka Doncic Rookie RC #280 PSA 10 Dallas Mavericks",
+    "price": 265.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/138004581969?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item2021b6ce51:g:hkIAAeSwSC1rHkKh",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-13T08:00:30.535095+00:00"
+  },
+  "v1|287796159106|0": {
+    "item_id": "v1|287796159106|0",
+    "title": "Pokemon PSA 8 Mewtwo 10/102 Base Set EN Holo Rare 1999 Pokemon TCG Card",
+    "price": 219.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287796159106?_skw=1999+Pokemon+Base+Set+Mewtwo+10%2F102+Holo+PSA+8&hash=item4301fce282:g:4PQAAeSwRkVrHiMt",
+    "search_label": "1999 Pokemon Mewtwo 10/102 Holo PSA 8",
+    "search_query": "1999 Pokemon Base Set Mewtwo 10/102 Holo PSA 8",
+    "rejection": "above_max",
+    "min_price": 100.0,
+    "max_price": 160.0,
+    "first_recorded_at": "2026-12-13T08:00:30.535095+00:00"
   }
 }
