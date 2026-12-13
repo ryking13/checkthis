@@ -39609,5 +39609,31 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-13T20:05:10.441175+00:00"
+  },
+  "v1|117568108153|0": {
+    "item_id": "v1|117568108153|0",
+    "title": "Apple TV 4K 128GB Wi‑Fi + Ethernet 4K  3rd gen HDR Media For Repair Or Parts",
+    "price": 50.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/117568108153?_skw=apple+tv+4k+3rd&hash=item1b5f9af679:g:aIUAAeSwvDFrHxGw",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "below_min",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-13T21:50:13.609806+00:00"
+  },
+  "v1|820477202291|0": {
+    "item_id": "v1|820477202291|0",
+    "title": "StarCraft 64 Nintendo 64 N64 Cartridge Authentic",
+    "price": 110.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820477202291?_skw=StarCraft+64&hash=itembf08408f73:g:QMQAAeSwBzFrHJGU",
+    "search_label": "StarCraft 64",
+    "search_query": "StarCraft 64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-13T21:50:13.609806+00:00"
   }
 }
