@@ -39583,5 +39583,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-13T19:20:16.088663+00:00"
+  },
+  "v1|168925199994|0": {
+    "item_id": "v1|168925199994|0",
+    "title": "Pokemon TCG PSA 8 1999 Mewtwo 10/102 Base Set Holo EN Pokemon Card Age 6+",
+    "price": 240.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/168925199994?_skw=1999+Pokemon+Base+Set+Mewtwo+10%2F102+Holo+PSA+8&hash=item2754b9fe7a:g:zPQAAeSwBnlrHu7u",
+    "search_label": "1999 Pokemon Mewtwo 10/102 Holo PSA 8",
+    "search_query": "1999 Pokemon Base Set Mewtwo 10/102 Holo PSA 8",
+    "rejection": "above_max",
+    "min_price": 100.0,
+    "max_price": 160.0,
+    "first_recorded_at": "2026-12-13T19:35:13.877808+00:00"
   }
 }
