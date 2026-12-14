@@ -39804,5 +39804,18 @@
     "min_price": 39.0,
     "max_price": 100.0,
     "first_recorded_at": "2026-12-14T13:50:19.483621+00:00"
+  },
+  "v1|227661716237|0": {
+    "item_id": "v1|227661716237|0",
+    "title": "GREAT CONDITION!! Super Nintendo SNES Mega Man X2 Cartridge - SNS-ARXE-USA",
+    "price": 184.95,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/227661716237?_skw=Mega+Man+X2&hash=item3501b21b0d:g:9L4AAeSwNpxrGuiH",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-14T14:55:13.086319+00:00"
   }
 }
