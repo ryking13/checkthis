@@ -39752,5 +39752,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-14T03:30:16.864186+00:00"
+  },
+  "v1|287797724511|0": {
+    "item_id": "v1|287797724511|0",
+    "title": "SONY Walkman WM-F8 Cassette Player AM/FM Radio W/ headphones needs repair -READ",
+    "price": 75.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287797724511?_skw=sony+wm-F8&hash=item430214c55f:g:z~0AAeSwBWJrH5bf",
+    "search_label": "sony wm-F8 Walkman",
+    "search_query": "sony wm-F8",
+    "rejection": "above_max",
+    "min_price": 15.0,
+    "max_price": 61.0,
+    "first_recorded_at": "2026-12-14T09:00:16.907759+00:00"
   }
 }
