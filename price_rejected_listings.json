@@ -39934,5 +39934,18 @@
     "min_price": 100.0,
     "max_price": 160.0,
     "first_recorded_at": "2026-12-14T22:10:14.345707+00:00"
+  },
+  "v1|147729712794|0": {
+    "item_id": "v1|147729712794|0",
+    "title": "Apple TV 4K 3rd Gen 128GB Digital HD Media Streamer MN893LL/A WiFi + Ethernet",
+    "price": 159.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/147729712794?_skw=apple+tv+4k+3rd&hash=item226560869a:g:O7YAAeSwM8RrIHG9",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-14T22:50:19.044401+00:00"
   }
 }
