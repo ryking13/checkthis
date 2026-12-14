@@ -39882,5 +39882,18 @@
     "min_price": 45.0,
     "max_price": 65.0,
     "first_recorded_at": "2026-12-14T19:30:17.698762+00:00"
+  },
+  "v1|377730073687|0": {
+    "item_id": "v1|377730073687|0",
+    "title": "Apple TV 4K (3rd Gen) 128GB Wi-Fi + Ethernet 2160p HDR HDMI tvOS MN893LL/A",
+    "price": 210.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/377730073687?_skw=apple+tv+4k+3rd&hash=item57f2778457:g:BQ0AAeSwWblrHv~i",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-14T20:35:11.540980+00:00"
   }
 }
