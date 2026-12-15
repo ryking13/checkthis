@@ -39986,5 +39986,31 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-15T02:00:16.951636+00:00"
+  },
+  "v1|267872861573|0": {
+    "item_id": "v1|267872861573|0",
+    "title": "Apple iPod Classic 7th Generation 160GB 2009 TESTED WORKING",
+    "price": 175.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/267872861573?_skw=ipod+classic+7th+gen&hash=item3e5e777d85:g:jZYAAeSwvgJrIKzZ",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-15T03:05:18.723300+00:00"
+  },
+  "v1|940170055368|0": {
+    "item_id": "v1|940170055368|0",
+    "title": "2018-19 Panini Prizm Luka Doncic #280 Rookie RC Mavericks PSA 10 GEM MT",
+    "price": 249.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/940170055368?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=itemdae6808ec8:g:bQkAAeSwmaVrIKuU",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-15T03:05:18.723300+00:00"
   }
 }
