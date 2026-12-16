@@ -40272,5 +40272,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-16T02:15:14.396405+00:00"
+  },
+  "v1|267873713839|0": {
+    "item_id": "v1|267873713839|0",
+    "title": "STARCRAFT 64 Nintendo 64 N64 Blizzard Authentic Game Original Cartridge Tested",
+    "price": 119.12,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/267873713839?_skw=StarCraft+64&hash=item3e5e847eaf:g:elwAAeSwza5rIgBN",
+    "search_label": "StarCraft 64",
+    "search_query": "StarCraft 64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-16T03:15:14.173257+00:00"
   }
 }
