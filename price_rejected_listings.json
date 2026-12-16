@@ -40454,5 +40454,18 @@
     "min_price": 100.0,
     "max_price": 160.0,
     "first_recorded_at": "2026-12-16T16:20:14.900319+00:00"
+  },
+  "v1|365852391273|0": {
+    "item_id": "v1|365852391273|0",
+    "title": "Apple TV 4K 3rd Gen 64GB Wi-Fi Media Streamer - Fair",
+    "price": 209.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/365852391273?_skw=apple+tv+4k+3rd&hash=item552e807769:g:2cAAAOSw~bxj0Fda&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLFib4iqLWa8xqT8hkTU2%2FPyWUOP4A%2BEPSMftslnTzzWDM4FUJ%2Fw3ZUlEvU69YKEP%2F8Abs%2Bo1Dy75B6hmKSSx3zLrytLECE1KrYQDSC%2FSn%2Bq79G11v7myfUqbMNXwHdqWJEd3cSf%2FW%2FLneBgABTlDGEIT7OnVIXFvk1FHr3Q1Xzbq4DKZLmuhGoQdmHEr1PIIVyQoCC3BnWi23VrAP60l9G13cvLB%2FB6xhv9yiC2%2BHc177%2FzGfEZGqUdThvL9pX85LF6T66sq9ql5hon9N9wmBnX4KLMvP7L7LG1PMzJ7YvHQ%3D%3D",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-16T17:45:16.827825+00:00"
   }
 }
