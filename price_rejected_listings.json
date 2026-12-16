@@ -40233,5 +40233,18 @@
     "min_price": null,
     "max_price": 120.0,
     "first_recorded_at": "2026-12-15T23:40:16.263068+00:00"
+  },
+  "v1|407436165943|0": {
+    "item_id": "v1|407436165943|0",
+    "title": "StarCraft 64 (Nintendo 64, 2000) - Authentic Rare Blizzard N64 Cart - Tested & S",
+    "price": 120.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/407436165943?_skw=StarCraft+64&hash=item5edd168337:g:16YAAeSw3t1rIdf9",
+    "search_label": "StarCraft 64",
+    "search_query": "StarCraft 64",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 100.0,
+    "first_recorded_at": "2026-12-16T00:25:13.660899+00:00"
   }
 }
