@@ -40506,5 +40506,31 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-16T20:00:18.137218+00:00"
+  },
+  "v1|801050801061|0": {
+    "item_id": "v1|801050801061|0",
+    "title": "LUKA DONCIC 2018 PANINI PRIZM #280 ROOKIE CARD RC PSA 10 GEM LAKERS NBA (7324)",
+    "price": 300.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/801050801061?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=itemba825933a5:g:kFsAAeSwBq9rIvkZ",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-16T20:55:11.301287+00:00"
+  },
+  "v1|316202693321|0": {
+    "item_id": "v1|316202693321|0",
+    "title": "LUKA DONCIC 2018 PANINI PRIZM #280 ROOKIE CARD RC PSA 10 GEM LAKERS NBA (4732)",
+    "price": 300.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/316202693321?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item499f2632c9:g:u6cAAeSwZuhrIvjL",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-16T20:55:11.301287+00:00"
   }
 }
