@@ -40558,5 +40558,18 @@
     "min_price": 40.0,
     "max_price": 145.0,
     "first_recorded_at": "2026-12-16T21:15:15.327557+00:00"
+  },
+  "v1|267874515343|0": {
+    "item_id": "v1|267874515343|0",
+    "title": "SONY WALKMAN WM-FX195 Portable AM/FM Radio Cassette Player CASSETTE- For Parts",
+    "price": 37.3,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/267874515343?_skw=sony+wm-FX195&hash=item3e5e90b98f:g:lZEAAeSwRhNrIv8d",
+    "search_label": "sony wm-FX195 Walkman",
+    "search_query": "sony wm-FX195",
+    "rejection": "above_max",
+    "min_price": 9.0,
+    "max_price": 30.0,
+    "first_recorded_at": "2026-12-16T21:40:15.476076+00:00"
   }
 }
