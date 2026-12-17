@@ -40792,5 +40792,18 @@
     "min_price": 9.0,
     "max_price": 30.0,
     "first_recorded_at": "2026-12-17T19:10:13.373548+00:00"
+  },
+  "v1|267875259047|0": {
+    "item_id": "v1|267875259047|0",
+    "title": "PSA 10 GEM MT - 2018 Panini Prizm #280, LUKA DONCIC Rookie, Los Angeles Lakers",
+    "price": 225.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/267875259047?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item3e5e9c12a7:g:EgsAAeSwzDZrFhP1",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-17T19:15:20.726244+00:00"
   }
 }
