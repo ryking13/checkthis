@@ -40688,5 +40688,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-17T03:20:14.899768+00:00"
+  },
+  "v1|366887549462|0": {
+    "item_id": "v1|366887549462|0",
+    "title": "Texas Instruments TI-Nspire CX II CAS Graphing Calculator Blue  ",
+    "price": 79.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/366887549462?_skw=ti-nspire+cx+ii+cas&hash=item556c33ba16:g:N8sAAeSwmpJrI3BE",
+    "search_label": "TI-Nspire CX II CAS",
+    "search_query": "ti-nspire cx ii cas",
+    "rejection": "above_max",
+    "min_price": 45.0,
+    "max_price": 65.0,
+    "first_recorded_at": "2026-12-17T06:00:16.897429+00:00"
   }
 }
