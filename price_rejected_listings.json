@@ -40649,5 +40649,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-17T02:20:13.193420+00:00"
+  },
+  "v1|307339289861|0": {
+    "item_id": "v1|307339289861|0",
+    "title": "Mega Man X2 SNES Cartridge Only Authentic SNS-ARXE-USA",
+    "price": 185.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/307339289861?_skw=Mega+Man+X2&hash=item478ed96505:g:2VEAAeSwSbxrD4Il&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIl%2FcEL%2BD8gcHEhQ8e0zDJHktu83JrUzyD9br2ZyTzqg%2F4O38xJi3EkcVLytbfIuD%2FWlfU0i9r%2B1F1uNQFY4g%2BDAP8fYIY7PI%2BOFtNj7Rc5BrCdPoc61iRouyJYbxvfJPBykcGP9h1tQpN62ZiSvGmrWXt2agssLW7tgppVc15IzKiQkU47tDZrNPMY7Hfmx481ebBcU6en%2FqsZHJWq4G66UfTi2E1SOg%2BEfPqhnOn7hTj8Egov%2FA1T6OwrrQ3T4--fqRbg9BnPyW1H2ZrIHBkRqwWnlbHuQY4wcdCaEe8BrQ%3D%3D",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-17T02:35:22.443352+00:00"
   }
 }
