@@ -41104,5 +41104,31 @@
     "min_price": 15.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-18T07:00:18.799065+00:00"
+  },
+  "v1|920264624221|0": {
+    "item_id": "v1|920264624221|0",
+    "title": "APPLE A2843 TV 4K 3RD GEN 128GB WI-FI ETHERNET STREAMING MEDIA PLAYER BOX",
+    "price": 193.57,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/920264624221?_skw=apple+tv+4k+3rd&hash=itemd6440bc85d:g:WZMAAeSwlgprItH3",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-18T09:00:23.246193+00:00"
+  },
+  "v1|820495636795|0": {
+    "item_id": "v1|820495636795|0",
+    "title": "1999 Pokemon Base Set Mewtwo Holo PSA 8 #10/102 English Holo Rare",
+    "price": 194.5,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820495636795?_skw=1999+Pokemon+Base+Set+Mewtwo+10%2F102+Holo+PSA+8&hash=itembf0959d93b:g:I1cAAeSwWv9rJM9d",
+    "search_label": "1999 Pokemon Mewtwo 10/102 Holo PSA 8",
+    "search_query": "1999 Pokemon Base Set Mewtwo 10/102 Holo PSA 8",
+    "rejection": "above_max",
+    "min_price": 100.0,
+    "max_price": 160.0,
+    "first_recorded_at": "2026-12-18T09:00:23.246193+00:00"
   }
 }
