@@ -236,7 +236,7 @@ ITEMS = [
     },
     {
         "label": "sony wm-F15 Walkman",
-        "query": "sony wm-F15
+        "query": "sony wm-F15",
         "max_price": 125,
         "min_price": 15,
         "require_words": ["sony", "walkman"],
