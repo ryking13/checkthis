@@ -40935,5 +40935,57 @@
     "min_price": 45.0,
     "max_price": 65.0,
     "first_recorded_at": "2026-12-18T03:00:15.376768+00:00"
+  },
+  "v1|801055427701|0": {
+    "item_id": "v1|801055427701|0",
+    "title": "Apple TV 4K 3rd Gen 128GB Wi‑Fi + Ethernet Box Dolby Vision/Atmos",
+    "price": 210.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/801055427701?_skw=apple+tv+4k+3rd&hash=itemba829fcc75:g:w9sAAeSwEnprJKMI",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-18T03:15:26.994036+00:00"
+  },
+  "v1|128257414412|0": {
+    "item_id": "v1|128257414412|0",
+    "title": "Mega Man X2 - Super Nintendo with Case - SNES Capcom Game",
+    "price": 199.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/128257414412?_skw=Mega+Man+X2&hash=item1ddcbcd50c:g:l7UAAeSwbwVrIGUq",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-18T03:15:26.994036+00:00"
+  },
+  "v1|384163198198|0": {
+    "item_id": "v1|384163198198|0",
+    "title": "LUKA DONCIC 2018 PANINI PRIZM #280 ROOKIE CARD RC PSA 10 GEM NBA LAKERS (2080)",
+    "price": 300.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/384163198198?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item5971e934f6:g:e~gAAeSww59rIvmr",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-18T03:15:26.994036+00:00"
+  },
+  "v1|384157539983|0": {
+    "item_id": "v1|384157539983|0",
+    "title": "LUKA DONCIC 2018 PANINI PRIZM #280 ROOKIE CARD RC PSA 10 GEM NBA LAKERS (4424)",
+    "price": 300.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/384157539983?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item597192de8f:g:UQoAAeSwUCFrIvlT",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-18T03:15:26.994036+00:00"
   }
 }
