@@ -116,14 +116,14 @@ RETRO_EXCLUDE_WORDS = ["poster", "posters", "arcade", "software", "japan", "fami
 BASEBALL_CARD_EXCLUDE_WORDS = ["sgc", "bccg", "bgs", "beckett", "cgc", "csg", "hga", "tag", "reprint", "replica", "reproduction", "custom", "proxy", "fake", "counterfeit", "digital", "lot", "lots"]
 
 ITEMS = [
-    {
-        "label": "Yankees Seinfeld George Costanza Nap Bobble Head",
-        "query": "George Costanza Nap Bobble Head",
-        "max_price": 120,
-        "require_any": ["nap", "sleep", "sleeping"],
-        "exclude_words": ["schaumburg", "boomers", "traveling", "secretary", "coat", "calzone", "biologist"],
-        "mode_only": "default", "every_n_runs": 2
-    },
+    #{
+    #    "label": "Yankees Seinfeld George Costanza Nap Bobble Head",
+    #    "query": "George Costanza Nap Bobble Head",
+    #    "max_price": 120,
+    #    "require_any": ["nap", "sleep", "sleeping"],
+    #    "exclude_words": ["schaumburg", "boomers", "traveling", "secretary", "coat", "calzone", "biologist"],
+    #    "mode_only": "default", "every_n_runs": 2
+    #},
     {
         "label": "Yankees Seinfeld George Costanza Calzone Bobble Head",
         "query": "George Costanza Calzone Bobble Head",
@@ -132,14 +132,14 @@ ITEMS = [
         "exclude_words": ["schaumburg", "boomers", "traveling", "secretary", "coat", "nap", "sleep", "sleeping", "biologist"],
         "mode_only": "default", "every_n_runs": 2
     },
-    {
-        "label": "Yankees Seinfeld George Costanza Traveling Secretary Bobble Head",
-        "query": "George Costanza Traveling Secretary Bobble Head",
-        "max_price": 100,
-        "require_any": ["traveling", "secretary"],
-        "exclude_words": ["schaumburg", "boomers", "coat", "nap", "sleep", "sleeping", "biologist", "calzone"],
-        "mode_only": "default", "every_n_runs": 8
-    },
+    #{
+    #    "label": "Yankees Seinfeld George Costanza Traveling Secretary Bobble Head",
+    #    "query": "George Costanza Traveling Secretary Bobble Head",
+    #    "max_price": 100,
+    #    "require_any": ["traveling", "secretary"],
+    #    "exclude_words": ["schaumburg", "boomers", "coat", "nap", "sleep", "sleeping", "biologist", "calzone"],
+    #    "mode_only": "default", "every_n_runs": 8
+    #},
     {
         "label": "Seinfeld George Costanza coat Bobble Head",
         "query": "cyclones Seinfeld George Costanza coat Bobble Head",
@@ -235,6 +235,15 @@ ITEMS = [
         "every_n_runs": 3
     },
     {
+        "label": "sony wm-F15 Walkman",
+        "query": "sony wm-F15
+        "max_price": 125,
+        "min_price": 15,
+        "require_words": ["sony", "walkman"],
+        "require_any": ["wm-f15", "wm f15", "wmf15"],
+        "every_n_runs": 3
+    },
+    {
         "label": "sony wm-F100 Walkman",
         "query": "sony wm-F100",
         "max_price": 125,
@@ -277,13 +286,13 @@ ITEMS = [
     #    "require_words": ["PGA European Tour"],
     #    "exclude_words": RETRO_EXCLUDE_WORDS + ["super", "SNES", "sega","photo","lost","boy","gameboy","playstation", "box", "card", "manual"],
     #},
-    {
-        "label": "Castlevania Legacy of Darkness n64",
-        "query": "Castlevania Legacy of Darkness",
-        "max_price": 130,
-        "min_price": 39,
-        "exclude_words": RETRO_EXCLUDE_WORDS + ["box", "manual"],
-    },
+    #{
+    #    "label": "Castlevania Legacy of Darkness n64",
+    #    "query": "Castlevania Legacy of Darkness",
+    #    "max_price": 130,
+    #    "min_price": 39,
+    #    "exclude_words": RETRO_EXCLUDE_WORDS + ["box", "manual"],
+    #},
     {
         "label": "Ogre Battle 64",
         "query": "Ogre Battle 64",
@@ -389,14 +398,14 @@ ITEMS = [
     #    "require_any": ["mega man 64", "megaman 64", "megaman64"],
     #    "exclude_words": RETRO_EXCLUDE_WORDS,
     #},
-    {
-        "label": "StarCraft 64",
-        "query": "StarCraft 64",
-        "max_price": 100,
-        "min_price": 39,
-        "require_any": ["starcraft 64", "starcraft64"],
-        "exclude_words": RETRO_EXCLUDE_WORDS,
-    },
+    #{
+    #    "label": "StarCraft 64",
+    #    "query": "StarCraft 64",
+    #    "max_price": 100,
+    #    "min_price": 39,
+    #    "require_any": ["starcraft 64", "starcraft64"],
+    #    "exclude_words": RETRO_EXCLUDE_WORDS,
+    #},
     # --- Sports Cards ---
     #{
     #    "label": "Chipper Jones 1991 Topps #333 PSA 10",
