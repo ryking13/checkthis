@@ -41273,5 +41273,18 @@
     "min_price": 40.0,
     "max_price": 145.0,
     "first_recorded_at": "2026-12-19T00:10:23.338254+00:00"
+  },
+  "v1|840232716285|0": {
+    "item_id": "v1|840232716285|0",
+    "title": "Sony WM-F15 Cassette AM/FM Walkman For Parts Not Working",
+    "price": 14.88,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/840232716285?_skw=sony+wm-F15&hash=itemc3a1c5c7fd:g:b8wAAeSwaBZrJc29",
+    "search_label": "sony wm-F15 Walkman",
+    "search_query": "sony wm-F15",
+    "rejection": "below_min",
+    "min_price": 15.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-19T00:30:44.062175+00:00"
   }
 }
