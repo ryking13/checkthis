@@ -41624,5 +41624,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-19T23:15:17.735933+00:00"
+  },
+  "v1|327516649606|0": {
+    "item_id": "v1|327516649606|0",
+    "title": "Ogre Battle 64: Person of Lordly Caliber Nintendo 64 N64 Board Pic Authentic ",
+    "price": 185.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/327516649606?_skw=Ogre+Battle+64&hash=item4c41837886:g:ypcAAeSweqlrJxRq",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "above_max",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-19T23:45:17.491667+00:00"
   }
 }
