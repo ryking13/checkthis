@@ -41598,5 +41598,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-19T22:00:34.506193+00:00"
+  },
+  "v1|168838270004|0": {
+    "item_id": "v1|168838270004|0",
+    "title": "3200mAh Replacement Battery for TI-84 Plus CE TI Nspire CX II CX CAS II Upgrade",
+    "price": 22.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/168838270004?_skw=ti-nspire+cx+ii+cas&hash=item274f8b8c34:g:tiAAAeSw9XNrHc1g",
+    "search_label": "TI-Nspire CX II CAS",
+    "search_query": "ti-nspire cx ii cas",
+    "rejection": "below_min",
+    "min_price": 45.0,
+    "max_price": 65.0,
+    "first_recorded_at": "2026-12-19T22:45:16.387215+00:00"
   }
 }
