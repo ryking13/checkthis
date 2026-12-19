@@ -41351,5 +41351,31 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-19T06:00:28.440688+00:00"
+  },
+  "v1|307342886695|0": {
+    "item_id": "v1|307342886695|0",
+    "title": "2018 PANINI PRIZM #280 LUKA DONCIC ROOKIE RC PSA 10",
+    "price": 239.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/307342886695?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item478f104727:g:GfEAAeSwG5ZrJiUV",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-19T07:00:23.134036+00:00"
+  },
+  "v1|117574418704|0": {
+    "item_id": "v1|117574418704|0",
+    "title": "2018 PANINI PRIZM #280 LUKA DONCIC ROOKIE RC PSA 10",
+    "price": 239.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/117574418704?_skw=Luka+Doncic+2018+Prizm+280+psa+10&hash=item1b5ffb4110:g:GQMAAeSwz5FrJiTT",
+    "search_label": "Luka Doncic 2018 Prizm #280 RC PSA 10",
+    "search_query": "Luka Doncic 2018 Prizm 280 psa 10",
+    "rejection": "above_max",
+    "min_price": 70.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2026-12-19T07:00:23.134036+00:00"
   }
 }
