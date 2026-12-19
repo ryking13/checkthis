@@ -41325,5 +41325,31 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-19T02:45:34.554042+00:00"
+  },
+  "v1|117573833677|0": {
+    "item_id": "v1|117573833677|0",
+    "title": "Apple iPod classic 7th Generation Silver (160 GB)",
+    "price": 140.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/117573833677?_skw=ipod+classic+7th+gen&hash=item1b5ff253cd:g:~kYAAeSw3GJrJW5g",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-19T06:00:28.440688+00:00"
+  },
+  "v1|407443205993|0": {
+    "item_id": "v1|407443205993|0",
+    "title": "Apple iPod Classic 160GB Digital Music - Needs To Be Restored",
+    "price": 159.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/407443205993?_skw=ipod+classic+7th+gen&hash=item5edd81ef69:g:qz0AAeSw4NtrJhWh",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-19T06:00:28.440688+00:00"
   }
 }
