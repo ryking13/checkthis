@@ -41702,5 +41702,31 @@
     "min_price": 45.0,
     "max_price": 65.0,
     "first_recorded_at": "2026-12-20T05:00:37.845772+00:00"
+  },
+  "v1|407445196643|0": {
+    "item_id": "v1|407445196643|0",
+    "title": "Apple TV 4K 3rd Gen, WiFi + Ethernet, 128GB (Model A2843)",
+    "price": 180.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/407445196643?_skw=apple+tv+4k+3rd&hash=item5edda04f63:g:U9wAAeSwO3prJ2hS",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-20T06:00:21.801265+00:00"
+  },
+  "v1|307213472555|0": {
+    "item_id": "v1|307213472555|0",
+    "title": "Sony Sports Walkman WM-FS191 AM/FM Cassette Player Yellow Gray Tested Works",
+    "price": 39.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/307213472555?_skw=Sony+WM-FS191+Walkman&hash=item478759932b:g:WPAAAeSwdhJqwjsw",
+    "search_label": "Sony WM-FS191 Sport Walkman FM Radio",
+    "search_query": "Sony WM-FS191 Walkman",
+    "rejection": "above_max",
+    "min_price": 9.0,
+    "max_price": 30.0,
+    "first_recorded_at": "2026-12-20T06:00:21.801265+00:00"
   }
 }
