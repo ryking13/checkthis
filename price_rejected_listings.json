@@ -41884,5 +41884,18 @@
     "min_price": 40.0,
     "max_price": 145.0,
     "first_recorded_at": "2026-12-21T02:10:15.682059+00:00"
+  },
+  "v1|307345544444|0": {
+    "item_id": "v1|307345544444|0",
+    "title": "Sony Walkman WM-F100II AM FM Auto Reverse Cassette Player Silver Japan Works",
+    "price": 150.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/307345544444?_skw=sony+wm-F100&hash=item478f38d4fc:g:MBkAAeSwv7hrKIMP",
+    "search_label": "sony wm-F100 Walkman",
+    "search_query": "sony wm-F100",
+    "rejection": "above_max",
+    "min_price": 25.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-21T02:25:15.783875+00:00"
   }
 }
