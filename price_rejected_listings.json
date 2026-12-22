@@ -42131,5 +42131,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-22T13:30:20.782903+00:00"
+  },
+  "v1|117573891596|0": {
+    "item_id": "v1|117573891596|0",
+    "title": "Apple iPod classic 160gb black 7th gen MC297LL, clean OEM/matching s/n's",
+    "price": 185.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/117573891596?_skw=ipod+classic+7th+gen&hash=item1b5ff3360c:g:fkEAAeSwx4VrJYBR",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-22T14:45:30.575819+00:00"
   }
 }
