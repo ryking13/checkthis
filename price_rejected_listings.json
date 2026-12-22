@@ -42118,5 +42118,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-22T13:00:22.843288+00:00"
+  },
+  "v1|860255947019|0": {
+    "item_id": "v1|860255947019|0",
+    "title": "Apple iPod Classic 7th Gen 160GB Silver A1238 Bundle - TESTED",
+    "price": 129.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/860255947019?_skw=ipod+classic+7th+gen&hash=itemc84b40090b:g:m-8AAeSwhSlrKnpa",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-22T13:30:20.782903+00:00"
   }
 }
