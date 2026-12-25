@@ -42547,5 +42547,18 @@
     "min_price": null,
     "max_price": 40.0,
     "first_recorded_at": "2026-12-25T03:35:27.647553+00:00"
+  },
+  "v1|134470691919|0": {
+    "item_id": "v1|134470691919|0",
+    "title": "Apple TV 4K 3rd Generation 128GB Black MN893LL/A",
+    "price": 159.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/134470691919?_skw=apple+tv+4k+3rd&hash=item1f4f13ec4f:g:jLAAAeSwMgZqxYMm",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-25T03:55:18.241546+00:00"
   }
 }
