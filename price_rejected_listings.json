@@ -42664,5 +42664,31 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-12-26T01:50:18.160948+00:00"
+  },
+  "v1|377765362373|0": {
+    "item_id": "v1|377765362373|0",
+    "title": "3D Printed Battery Cover Fits Sony Walkman WM-F8 WM-F9",
+    "price": 12.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/377765362373?_skw=sony+wm-F8&hash=item57f491fac5:g:2WYAAeSwwaNrL0B3",
+    "search_label": "sony wm-F8 Walkman",
+    "search_query": "sony wm-F8",
+    "rejection": "below_min",
+    "min_price": 15.0,
+    "max_price": 61.0,
+    "first_recorded_at": "2026-12-26T05:00:21.787025+00:00"
+  },
+  "v1|287817530365|0": {
+    "item_id": "v1|287817530365|0",
+    "title": "MEGA MAN X2 1995 VGC Authentic Super Nintendo SNES X 2 Clean Pins Tested",
+    "price": 231.95,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287817530365?_skw=Mega+Man+X2&hash=item430342fbfd:g:ynYAAeSwamhqwHNP",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-26T05:00:21.787025+00:00"
   }
 }
