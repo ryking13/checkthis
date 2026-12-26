@@ -42638,5 +42638,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-26T00:05:16.689683+00:00"
+  },
+  "v1|366905068247|0": {
+    "item_id": "v1|366905068247|0",
+    "title": "Apple iPod Classic 160GB A1238 Black Tested Working Holds Charge 680 Songs",
+    "price": 125.95,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/366905068247?_skw=ipod+classic+7th+gen&hash=item556d3f0ad7:g:KZ4AAeSw0nBrLxDP",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-26T01:10:21.171723+00:00"
   }
 }
