@@ -42768,5 +42768,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-26T22:05:28.009660+00:00"
+  },
+  "v1|920295810710|0": {
+    "item_id": "v1|920295810710|0",
+    "title": "ogre battle 64: person of lordly caliber - tested and saves. Authentic",
+    "price": 149.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/920295810710?_skw=Ogre+Battle+64&hash=itemd645e7a696:g:WrMAAeSwAAVrMDjP",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "above_max",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-26T22:25:16.020551+00:00"
   }
 }
