@@ -42859,5 +42859,18 @@
     "min_price": 45.0,
     "max_price": 65.0,
     "first_recorded_at": "2026-12-27T06:00:25.815931+00:00"
+  },
+  "v1|820530324475|0": {
+    "item_id": "v1|820530324475|0",
+    "title": "Sony Walkman WM-F100 Cassette Player Auto Reverse AM/FM Dolby NR Case",
+    "price": 155.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/820530324475?_skw=sony+wm-F100&hash=itembf0b6b23fb:g:jGwAAeSwo1drMKqT",
+    "search_label": "sony wm-F100 Walkman",
+    "search_query": "sony wm-F100",
+    "rejection": "above_max",
+    "min_price": 25.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-27T10:00:20.848217+00:00"
   }
 }
