@@ -42872,5 +42872,18 @@
     "min_price": 25.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-27T10:00:20.848217+00:00"
+  },
+  "v1|287518142926|589422990889": {
+    "item_id": "v1|287518142926|589422990889",
+    "title": "Ogre Battle 64 Person of Lordly Caliber Unisex Jersey Short Sleeve Graphic Tee",
+    "price": 22.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287518142926?_skw=Ogre+Battle+64&hash=item42f16ab1ce:g:ZOEAAeSwWQxqes5C",
+    "search_label": "Ogre Battle 64",
+    "search_query": "Ogre Battle 64",
+    "rejection": "below_min",
+    "min_price": 40.0,
+    "max_price": 145.0,
+    "first_recorded_at": "2026-12-27T13:20:17.840487+00:00"
   }
 }
