@@ -42820,5 +42820,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-27T02:35:17.606584+00:00"
+  },
+  "v1|287818828083|0": {
+    "item_id": "v1|287818828083|0",
+    "title": "Seinfeld George Costanza Calzone Bobblehead Starr Exclusive (NY Yankees) 2036",
+    "price": 59.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287818828083?_skw=George+Costanza+Calzone+Bobble+Head&hash=item430356c933:g:5M0AAeSw2~FrJDM9",
+    "search_label": "Yankees Seinfeld George Costanza Calzone Bobble Head",
+    "search_query": "George Costanza Calzone Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 40.0,
+    "first_recorded_at": "2026-12-27T03:05:18.092755+00:00"
   }
 }
