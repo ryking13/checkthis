@@ -42885,5 +42885,18 @@
     "min_price": 40.0,
     "max_price": 145.0,
     "first_recorded_at": "2026-12-27T13:20:17.840487+00:00"
+  },
+  "v1|168951678675|0": {
+    "item_id": "v1|168951678675|0",
+    "title": "SEINFELD TV GEORGE COSTANZA BUBBLE BOY BIG COAT BOBBLEHEAD BROOKLYN CYCLONES",
+    "price": 80.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/168951678675?_skw=cyclones+Seinfeld+George+Costanza+coat+Bobble+Head&hash=item27564e06d3:g:mbcAAeSwnFFrMRWS",
+    "search_label": "Seinfeld George Costanza coat Bobble Head",
+    "search_query": "cyclones Seinfeld George Costanza coat Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 55.0,
+    "first_recorded_at": "2026-12-27T14:00:22.616750+00:00"
   }
 }
