@@ -43028,5 +43028,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2026-12-28T06:00:27.628873+00:00"
+  },
+  "v1|407462325254|0": {
+    "item_id": "v1|407462325254|0",
+    "title": "Nintendo Power Magazine January 1995 Vol 69 Issue 95 Batman Mega Man X2",
+    "price": 20.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/407462325254?_skw=Mega+Man+X2&hash=item5edea5ac06:g:8YEAAeSwa61rMrbO",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "below_min",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2026-12-28T19:30:39.205402+00:00"
   }
 }
