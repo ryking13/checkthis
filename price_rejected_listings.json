@@ -43080,5 +43080,18 @@
     "min_price": 45.0,
     "max_price": 65.0,
     "first_recorded_at": "2026-12-28T22:50:18.820057+00:00"
+  },
+  "v1|840257689587|0": {
+    "item_id": "v1|840257689587|0",
+    "title": "Apple TV 4K (3rd Gen) 128GB Wi‑Fi + Ethernet 4K HDR Dolby Vision w/ HDMI cable",
+    "price": 150.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/840257689587?_skw=apple+tv+4k+3rd&hash=itemc3a342d7f3:g:0JEAAeSwaLJrMugD",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2026-12-28T23:05:17.342361+00:00"
   }
 }
