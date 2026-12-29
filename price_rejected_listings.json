@@ -43210,5 +43210,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-29T19:25:17.753139+00:00"
+  },
+  "v1|287821792670|0": {
+    "item_id": "v1|287821792670|0",
+    "title": "Apple iPod Classic 7th Gen 160GB Black A1238 Reset Tested Powers On",
+    "price": 175.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/287821792670?_skw=ipod+classic+7th+gen&hash=item430384059e:g:FzMAAeSwwFFrMsDH",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-29T20:05:36.420413+00:00"
   }
 }
