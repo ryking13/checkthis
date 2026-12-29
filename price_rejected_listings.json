@@ -43262,5 +43262,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2026-12-29T21:25:15.402640+00:00"
+  },
+  "v1|366911704708|0": {
+    "item_id": "v1|366911704708|0",
+    "title": "Apple iPod Classic 7th Generation Black A1238 160GB",
+    "price": 180.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/366911704708?_skw=ipod+classic+7th+gen&hash=item556da44e84:g:MS8AAeSwVldrJBSB",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-29T22:10:17.820482+00:00"
   }
 }
