@@ -43509,5 +43509,18 @@
     "min_price": 70.0,
     "max_price": 200.0,
     "first_recorded_at": "2026-12-30T18:30:38.771718+00:00"
+  },
+  "v1|327534172387|0": {
+    "item_id": "v1|327534172387|0",
+    "title": "iPod Classic 160bg 7th Generation  Gray ",
+    "price": 139.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/327534172387?_skw=ipod+classic+7th+gen&hash=item4c428ed8e3:g:IS0AAeSwFY5rNU-p&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIxgehK9PsGsUKdTjxdf55sP6dHrX10C5eK72SYrSzXGGJd%2FsOt5k5tZ%2ByKDHm%2Bun19PJ%2FFEDzsmU7%2FhDT9HLEGofzilp5uWn1BEtPquv2hAej4KrZIJAgX6aq%2Fbe%2Brb3OhK84aSOY1YEw89lQKzjHPBNWQGkqz%2BHrou4WEvjn1ZtFNddLouIFYa61KoAsRUUqWgXB6JiD%2Fcti9wTnelxKj2V8aQLEYZrSZbnCVqL62moLQY5%2FKlXjxQcWQKF9CgCnp3l5R04ah6rAd7b%2FbUcrjexagYpYmxbg0%2B%2BIdXHJBSA%3D%3D",
+    "search_label": "ipod classic 7th gen",
+    "search_query": "ipod classic 7th gen",
+    "rejection": "above_max",
+    "min_price": 85.0,
+    "max_price": 125.0,
+    "first_recorded_at": "2026-12-30T18:45:20.506760+00:00"
   }
 }
