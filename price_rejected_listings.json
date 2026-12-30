@@ -43379,5 +43379,18 @@
     "min_price": 40.0,
     "max_price": 145.0,
     "first_recorded_at": "2026-12-30T03:10:19.072229+00:00"
+  },
+  "v1|147749426557|0": {
+    "item_id": "v1|147749426557|0",
+    "title": "TI-Nspire CX II CAS Graphing Calculator with Box and USB Cable",
+    "price": 89.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/147749426557?_skw=ti-nspire+cx+ii+cas&hash=item22668d557d:g:bfUAAeSwiIZrNImy",
+    "search_label": "TI-Nspire CX II CAS",
+    "search_query": "ti-nspire cx ii cas",
+    "rejection": "above_max",
+    "min_price": 45.0,
+    "max_price": 65.0,
+    "first_recorded_at": "2026-12-30T05:00:27.230063+00:00"
   }
 }
