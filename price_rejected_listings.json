@@ -43769,5 +43769,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2027-01-01T03:30:39.641849+00:00"
+  },
+  "v1|168961684267|0": {
+    "item_id": "v1|168961684267|0",
+    "title": "2016-17 Donruss Optic LeBron James #15 PSA 10 GEM MINT Cleveland Cavaliers",
+    "price": 270.18,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/168961684267?_skw=LeBron+James+%2315+2016+Panini+Donruss+Optic+psa+10&hash=item2756e6b32b:g:BlcAAeSwyOFrN1Ro",
+    "search_label": "LeBron James #15 2016 Panini Donruss Optic PSA 10",
+    "search_query": "LeBron James #15 2016 Panini Donruss Optic psa 10",
+    "rejection": "above_max",
+    "min_price": 75.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2027-01-01T08:00:17.302191+00:00"
   }
 }
