@@ -43912,5 +43912,18 @@
     "min_price": 85.0,
     "max_price": 125.0,
     "first_recorded_at": "2027-01-01T22:10:36.865871+00:00"
+  },
+  "v1|128165172666|0": {
+    "item_id": "v1|128165172666|0",
+    "title": "GEORGE COSTANZA Brooklyn Cyclones Marine Biologist Seinfeld Night SGA Bobblehead",
+    "price": 99.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/128165172666?_skw=George+Costanza+marine+biologist+Bobble+Head&hash=item1dd73d55ba:g:qVUAAeSwVZVq5SCL",
+    "search_label": "Seinfeld George Costanza marine biologist Bobble Head",
+    "search_query": "George Costanza marine biologist Bobble Head",
+    "rejection": "above_max",
+    "min_price": null,
+    "max_price": 70.0,
+    "first_recorded_at": "2027-01-01T22:25:12.584211+00:00"
   }
 }
