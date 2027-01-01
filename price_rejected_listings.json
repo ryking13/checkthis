@@ -43808,5 +43808,18 @@
     "min_price": 69.0,
     "max_price": 140.0,
     "first_recorded_at": "2027-01-01T17:35:12.239160+00:00"
+  },
+  "v1|257928447716|0": {
+    "item_id": "v1|257928447716|0",
+    "title": "Apple TV 4K A2843 Media Streamer Black HDR Dolby Atmos with Remote & Power Cable",
+    "price": 199.0,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/257928447716?_skw=apple+tv+4k+3rd&hash=item3c0dbbc6e4:g:l1gAAeSwdpNrN-Hg&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJA%2BWMckQwQIKenFIr%2B77a4jkAoXWEicJu3tsX%2FbXGyVTmHdpMBjM9QvaqVdvK%2F5%2Bv8oIziQYLfklDY5EM5c89D%2BbXVf3y8EMiQDQGytOJpLWMM9JbSj0R40NhmEfkZeacKx5vWoqnTdaE1GavK7DEjCrht0ZJlqJHW%2BOZt49pKE6%2BazQ8HY6QCeiGhK09sDa82hgsvXO2DN106I9awuFM7Z%2Fk4gnX2vym1J1Ba6k1uo574J%2FykMqwDvMd04JjDe%2Bg6wG37FBDlxUK1osL5dqCNCwCqjHYFftd%2Fn7yRfT0q4w%3D%3D",
+    "search_label": "apple tv 4k 3rd gen",
+    "search_query": "apple tv 4k 3rd",
+    "rejection": "above_max",
+    "min_price": 69.0,
+    "max_price": 140.0,
+    "first_recorded_at": "2027-01-01T17:45:16.926590+00:00"
   }
 }
