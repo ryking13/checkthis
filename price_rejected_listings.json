@@ -43977,5 +43977,31 @@
     "min_price": 40.0,
     "max_price": 145.0,
     "first_recorded_at": "2027-01-02T03:15:12.902691+00:00"
+  },
+  "v1|940211761527|0": {
+    "item_id": "v1|940211761527|0",
+    "title": "MEGA MAN X2 1995 VGC Authentic Super Nintendo SNES X 2 Clean Pins Tested",
+    "price": 227.95,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/940211761527?_skw=Mega+Man+X2&hash=itemdae8fcf177:g:ynYAAeSwamhqwHNP",
+    "search_label": "Mega Man X2 SNES",
+    "search_query": "Mega Man X2",
+    "rejection": "above_max",
+    "min_price": 39.0,
+    "max_price": 155.0,
+    "first_recorded_at": "2027-01-02T05:00:35.373181+00:00"
+  },
+  "v1|198907518174|0": {
+    "item_id": "v1|198907518174|0",
+    "title": "2016 Panini DONRUSS OPTIC LeBRON JAMES #15  PSA 10 GEM MINT with KOBE BRYANT",
+    "price": 249.99,
+    "currency": "USD",
+    "url": "https://www.ebay.com/itm/198907518174?_skw=LeBron+James+%2315+2016+Panini+Donruss+Optic+psa+10&hash=item2e4fcfdcde:g:8KcAAeSw2VBrOHjM",
+    "search_label": "LeBron James #15 2016 Panini Donruss Optic PSA 10",
+    "search_query": "LeBron James #15 2016 Panini Donruss Optic psa 10",
+    "rejection": "above_max",
+    "min_price": 75.0,
+    "max_price": 200.0,
+    "first_recorded_at": "2027-01-02T05:00:35.373181+00:00"
   }
 }
